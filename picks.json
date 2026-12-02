@@ -1,12 +1,12 @@
 {
-  "last_updated": "Dec 1, 2026 | 9:30 PM ET",
-  "last_updated_iso": "2026-12-01T21:30:14.358057-05:00",
+  "last_updated": "Dec 1, 2026 | 9:51 PM ET",
+  "last_updated_iso": "2026-12-01T21:51:58.016400-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-01",
-    "game_count": 8,
+    "game_count": 6,
     "spread_signal_count": 4,
-    "total_signal_count": 5,
+    "total_signal_count": 6,
     "next_snapshot": "9:55 PM ET",
     "next_snapshot_iso": "2026-12-01T21:55:00-05:00"
   },
@@ -120,6 +120,24 @@
       "minutes_before_tip": 78.3,
       "game_time": "8:40 PM ET",
       "snapshot_time": "2026-12-02T00:21:39.418123+00:00"
+    },
+    {
+      "event_id": "88fb69b40d4a7179985fb13ef4952d2e",
+      "away_team": "Minnesota Timberwolves",
+      "home_team": "Portland Trail Blazers",
+      "side": "OVER",
+      "line": "220",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.98",
+      "model_probability": "69.9%",
+      "sportsbook_fair_probability": "48.7%",
+      "model_edge": "21.2%",
+      "modeled_ev": "+38.4%",
+      "ev_numeric": 0.3842227662178703,
+      "model_projection": "230.2 points",
+      "minutes_before_tip": 78.2,
+      "game_time": "11:10 PM ET",
+      "snapshot_time": "2026-12-02T02:51:50.928568+00:00"
     },
     {
       "event_id": "0afc051c7af2551d2155356da71536b6",
