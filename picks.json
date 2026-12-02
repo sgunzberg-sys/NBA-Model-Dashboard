@@ -1,12 +1,12 @@
 {
-  "last_updated": "Dec 1, 2026 | 8:30 PM ET",
-  "last_updated_iso": "2026-12-01T20:30:11.327517-05:00",
+  "last_updated": "Dec 1, 2026 | 8:51 PM ET",
+  "last_updated_iso": "2026-12-01T20:51:43.245110-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-01",
     "game_count": 8,
-    "spread_signal_count": 5,
-    "total_signal_count": 6,
+    "spread_signal_count": 6,
+    "total_signal_count": 7,
     "next_snapshot": "8:55 PM ET",
     "next_snapshot_iso": "2026-12-01T20:55:00-05:00"
   },
@@ -84,6 +84,24 @@
       "snapshot_time": "2026-12-02T00:51:32.952755+00:00"
     },
     {
+      "event_id": "91ed2dba95756398ec7febd3bf857aab",
+      "away_team": "Utah Jazz",
+      "home_team": "Golden State Warriors",
+      "pick_team": "Golden State Warriors",
+      "line": "-4.5",
+      "book": "BetMGM",
+      "decimal_odds": "2.00",
+      "model_cover_probability": "59.5%",
+      "sportsbook_fair_probability": "48.8%",
+      "model_edge": "10.6%",
+      "modeled_ev": "+18.9%",
+      "ev_numeric": 0.1892716964675098,
+      "model_projection": "Golden State Warriors by 7.8",
+      "minutes_before_tip": 78.4,
+      "game_time": "10:10 PM ET",
+      "snapshot_time": "2026-12-02T01:51:34.457168+00:00"
+    },
+    {
       "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
       "away_team": "Toronto Raptors",
       "home_team": "Houston Rockets",
@@ -103,6 +121,24 @@
     }
   ],
   "totals": [
+    {
+      "event_id": "91ed2dba95756398ec7febd3bf857aab",
+      "away_team": "Utah Jazz",
+      "home_team": "Golden State Warriors",
+      "side": "OVER",
+      "line": "215.5",
+      "book": "BetRivers",
+      "decimal_odds": "1.89",
+      "model_probability": "82.2%",
+      "sportsbook_fair_probability": "50.0%",
+      "model_edge": "32.2%",
+      "modeled_ev": "+55.3%",
+      "ev_numeric": 0.553408812729498,
+      "model_projection": "232.9 points",
+      "minutes_before_tip": 78.3,
+      "game_time": "10:10 PM ET",
+      "snapshot_time": "2026-12-02T01:51:39.026126+00:00"
+    },
     {
       "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
       "away_team": "Toronto Raptors",
