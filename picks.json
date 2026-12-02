@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 1, 2026 | 6:51 PM ET",
-  "last_updated_iso": "2026-12-01T18:51:43.640581-05:00",
+  "last_updated": "Dec 1, 2026 | 7:21 PM ET",
+  "last_updated_iso": "2026-12-01T19:21:43.440570-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-01",
     "game_count": 8,
-    "spread_signal_count": 4,
-    "total_signal_count": 5,
-    "next_snapshot": "6:55 PM ET",
-    "next_snapshot_iso": "2026-12-01T18:55:00-05:00"
+    "spread_signal_count": 5,
+    "total_signal_count": 6,
+    "next_snapshot": "7:25 PM ET",
+    "next_snapshot_iso": "2026-12-01T19:25:00-05:00"
   },
   "spreads": [
     {
@@ -66,22 +66,40 @@
       "snapshot_time": "2026-12-01T23:21:34.568038+00:00"
     },
     {
+      "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "away_team": "Los Angeles Clippers",
+      "home_team": "Phoenix Suns",
+      "pick_team": "Los Angeles Clippers",
+      "line": "+6.5",
+      "book": "FanDuel",
+      "decimal_odds": "1.96",
+      "model_cover_probability": "64.3%",
+      "sportsbook_fair_probability": "48.6%",
+      "model_edge": "15.7%",
+      "modeled_ev": "+26.0%",
+      "ev_numeric": 0.2603663323157436,
+      "model_projection": "Phoenix Suns by 2.1",
+      "minutes_before_tip": 108.5,
+      "game_time": "9:10 PM ET",
+      "snapshot_time": "2026-12-02T00:21:32.802029+00:00"
+    },
+    {
       "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
       "away_team": "Toronto Raptors",
       "home_team": "Houston Rockets",
       "pick_team": "Toronto Raptors",
-      "line": "+6",
-      "book": "MyBookie.ag",
-      "decimal_odds": "1.91",
-      "model_cover_probability": "59.2%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "9.2%",
-      "modeled_ev": "+13.2%",
-      "ev_numeric": 0.1315896205843871,
+      "line": "+5.5",
+      "book": "BetMGM",
+      "decimal_odds": "1.98",
+      "model_cover_probability": "57.8%",
+      "sportsbook_fair_probability": "48.3%",
+      "model_edge": "9.5%",
+      "modeled_ev": "+14.5%",
+      "ev_numeric": 0.1454295682511992,
       "model_projection": "Houston Rockets by 3.2",
-      "minutes_before_tip": 108.4,
+      "minutes_before_tip": 78.5,
       "game_time": "8:40 PM ET",
-      "snapshot_time": "2026-12-01T23:51:33.589100+00:00"
+      "snapshot_time": "2026-12-02T00:21:32.802029+00:00"
     }
   ],
   "totals": [
@@ -99,9 +117,9 @@
       "modeled_ev": "+49.9%",
       "ev_numeric": 0.4988800489596083,
       "model_projection": "228.7 points",
-      "minutes_before_tip": 108.3,
+      "minutes_before_tip": 78.3,
       "game_time": "8:40 PM ET",
-      "snapshot_time": "2026-12-01T23:51:39.653749+00:00"
+      "snapshot_time": "2026-12-02T00:21:39.418123+00:00"
     },
     {
       "event_id": "0afc051c7af2551d2155356da71536b6",
@@ -156,6 +174,24 @@
       "minutes_before_tip": 78.2,
       "game_time": "7:10 PM ET",
       "snapshot_time": "2026-12-01T22:51:48.989678+00:00"
+    },
+    {
+      "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "away_team": "LA Clippers",
+      "home_team": "Phoenix Suns",
+      "side": "OVER",
+      "line": "222.5",
+      "book": "FanDuel",
+      "decimal_odds": "1.95",
+      "model_probability": "57.3%",
+      "sportsbook_fair_probability": "49.0%",
+      "model_edge": "8.3%",
+      "modeled_ev": "+11.7%",
+      "ev_numeric": 0.1166156670746634,
+      "model_projection": "226.2 points",
+      "minutes_before_tip": 108.3,
+      "game_time": "9:10 PM ET",
+      "snapshot_time": "2026-12-02T00:21:39.418123+00:00"
     },
     {
       "event_id": "9624072633d6831ccec878409de3e7f8",
