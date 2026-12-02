@@ -1,54 +1,17 @@
 {
-  "last_updated": "Dec 2, 2026 | 12:00 AM ET",
-  "last_updated_iso": "2026-12-02T00:00:10.518477-05:00",
+  "last_updated": "Dec 2, 2026 | 1:00 AM ET",
+  "last_updated_iso": "2026-12-02T01:00:12.164490-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-01",
     "game_count": 6,
-    "spread_signal_count": 1,
-    "total_signal_count": 2,
+    "spread_signal_count": 0,
+    "total_signal_count": 1,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
-  "spreads": [
-    {
-      "event_id": "91ed2dba95756398ec7febd3bf857aab",
-      "away_team": "Utah Jazz",
-      "home_team": "Golden State Warriors",
-      "pick_team": "Golden State Warriors",
-      "line": "-4.5",
-      "book": "BetMGM",
-      "decimal_odds": "2.00",
-      "model_cover_probability": "59.5%",
-      "sportsbook_fair_probability": "48.8%",
-      "model_edge": "10.6%",
-      "modeled_ev": "+18.9%",
-      "ev_numeric": 0.1892716964675098,
-      "model_projection": "Golden State Warriors by 7.8",
-      "minutes_before_tip": 78.4,
-      "game_time": "10:10 PM ET",
-      "snapshot_time": "2026-12-02T01:51:34.457168+00:00"
-    }
-  ],
+  "spreads": [],
   "totals": [
-    {
-      "event_id": "91ed2dba95756398ec7febd3bf857aab",
-      "away_team": "Utah Jazz",
-      "home_team": "Golden State Warriors",
-      "side": "OVER",
-      "line": "215.5",
-      "book": "BetRivers",
-      "decimal_odds": "1.89",
-      "model_probability": "82.2%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "32.2%",
-      "modeled_ev": "+55.3%",
-      "ev_numeric": 0.553408812729498,
-      "model_projection": "232.9 points",
-      "minutes_before_tip": 78.3,
-      "game_time": "10:10 PM ET",
-      "snapshot_time": "2026-12-02T01:51:39.026126+00:00"
-    },
     {
       "event_id": "88fb69b40d4a7179985fb13ef4952d2e",
       "away_team": "Minnesota Timberwolves",
@@ -69,6 +32,42 @@
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "91ed2dba95756398ec7febd3bf857aab",
+      "game_date": "2026-12-01",
+      "commence_time": "2026-12-02 03:10:00+00:00",
+      "game_time": "10:10 PM ET",
+      "away_team": "Utah Jazz",
+      "home_team": "Golden State Warriors",
+      "selection": "Golden State Warriors",
+      "line": "-4.5",
+      "book": "BetMGM",
+      "decimal_odds": "2.00",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 110,
+      "away_pts": 114,
+      "minutes_before_tip": 78.4
+    },
+    {
+      "market": "Total",
+      "event_id": "91ed2dba95756398ec7febd3bf857aab",
+      "game_date": "2026-12-01",
+      "commence_time": "2026-12-02 03:10:00+00:00",
+      "game_time": "10:10 PM ET",
+      "away_team": "Utah Jazz",
+      "home_team": "Golden State Warriors",
+      "selection": "OVER",
+      "line": "215.5",
+      "book": "BetRivers",
+      "decimal_odds": "1.89",
+      "result": "WIN",
+      "pnl": "+0.89",
+      "home_pts": 110,
+      "away_pts": 114,
+      "minutes_before_tip": 78.3
+    },
     {
       "market": "Spread",
       "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
@@ -1832,67 +1831,31 @@
       "home_pts": 123,
       "away_pts": 112,
       "minutes_before_tip": 73.4
-    },
-    {
-      "market": "Spread",
-      "event_id": "d4f288eeb0132970825be17748f2b4f0",
-      "game_date": "2026-11-11",
-      "commence_time": "2026-11-12 03:10:00+00:00",
-      "game_time": "10:10 PM ET",
-      "away_team": "Oklahoma City Thunder",
-      "home_team": "Portland Trail Blazers",
-      "selection": "Oklahoma City Thunder",
-      "line": "+2.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.97",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 118,
-      "away_pts": 108,
-      "minutes_before_tip": 73.4
-    },
-    {
-      "market": "Total",
-      "event_id": "d4f288eeb0132970825be17748f2b4f0",
-      "game_date": "2026-11-11",
-      "commence_time": "2026-11-12 03:10:00+00:00",
-      "game_time": "10:10 PM ET",
-      "away_team": "Oklahoma City Thunder",
-      "home_team": "Portland Trail Blazers",
-      "selection": "OVER",
-      "line": "224.5",
-      "book": "DraftKings",
-      "decimal_odds": "1.93",
-      "result": "WIN",
-      "pnl": "+0.93",
-      "home_pts": 118,
-      "away_pts": 108,
-      "minutes_before_tip": 73.3
     }
   ],
   "performance": {
-    "spread_record": "82-82-1",
-    "spread_roi": "-2.4%",
-    "totals_record": "78-82-0",
-    "totals_roi": "-5.8%",
+    "spread_record": "82-83-1",
+    "spread_roi": "-3.0%",
+    "totals_record": "79-82-0",
+    "totals_roi": "-5.3%",
     "periods": {
       "7": {
-        "spread_record": "3-2-0",
-        "spread_roi": "17.8%",
-        "totals_record": "4-2-0",
-        "totals_roi": "28.7%"
+        "spread_record": "3-3-0",
+        "spread_roi": "-1.8%",
+        "totals_record": "5-2-0",
+        "totals_roi": "37.3%"
       },
       "30": {
-        "spread_record": "56-49-1",
-        "spread_roi": "4.0%",
-        "totals_record": "51-56-0",
-        "totals_roi": "-8.0%"
+        "spread_record": "56-50-1",
+        "spread_roi": "3.1%",
+        "totals_record": "52-56-0",
+        "totals_roi": "-7.1%"
       },
       "All": {
-        "spread_record": "82-82-1",
-        "spread_roi": "-2.4%",
-        "totals_record": "78-82-0",
-        "totals_roi": "-5.8%"
+        "spread_record": "82-83-1",
+        "spread_roi": "-3.0%",
+        "totals_record": "79-82-0",
+        "totals_roi": "-5.3%"
       }
     }
   },
@@ -1910,14 +1873,14 @@
     },
     {
       "edge_range": "10-15%",
-      "spread_record": "22-10-1",
+      "spread_record": "22-11-1",
       "total_record": "28-26-0",
-      "combined_record": "50-36-1",
-      "combined_win_rate": "58.1%",
-      "combined_roi": "+12.9%",
-      "spread_n": 33,
+      "combined_record": "50-37-1",
+      "combined_win_rate": "57.5%",
+      "combined_roi": "+11.7%",
+      "spread_n": 34,
       "total_n": 54,
-      "combined_n": 87
+      "combined_n": 88
     },
     {
       "edge_range": "15-20%",
@@ -1933,13 +1896,13 @@
     {
       "edge_range": "20%+",
       "spread_record": "18-17-0",
-      "total_record": "13-13-0",
-      "combined_record": "31-30-0",
-      "combined_win_rate": "50.8%",
-      "combined_roi": "-1.0%",
+      "total_record": "14-13-0",
+      "combined_record": "32-30-0",
+      "combined_win_rate": "51.6%",
+      "combined_roi": "+0.4%",
       "spread_n": 35,
-      "total_n": 26,
-      "combined_n": 61
+      "total_n": 27,
+      "combined_n": 62
     }
   ]
 }
