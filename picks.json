@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 2, 2026 | 6:21 PM ET",
-  "last_updated_iso": "2026-12-02T18:21:39.976893-05:00",
+  "last_updated": "Dec 2, 2026 | 6:51 PM ET",
+  "last_updated_iso": "2026-12-02T18:51:39.912475-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-02",
     "game_count": 11,
     "spread_signal_count": 8,
     "total_signal_count": 8,
-    "next_snapshot": "6:25 PM ET",
-    "next_snapshot_iso": "2026-12-02T18:25:00-05:00"
+    "next_snapshot": "6:55 PM ET",
+    "next_snapshot_iso": "2026-12-02T18:55:00-05:00"
   },
   "spreads": [
     {
@@ -35,17 +35,17 @@
       "home_team": "San Antonio Spurs",
       "pick_team": "Toronto Raptors",
       "line": "+15",
-      "book": "Bovada",
-      "decimal_odds": "1.95",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.99",
       "model_cover_probability": "74.6%",
-      "sportsbook_fair_probability": "49.0%",
-      "model_edge": "25.6%",
-      "modeled_ev": "+45.4%",
-      "ev_numeric": 0.4537832533798516,
+      "sportsbook_fair_probability": "48.8%",
+      "model_edge": "25.7%",
+      "modeled_ev": "+48.4%",
+      "ev_numeric": 0.4836044483209768,
       "model_projection": "San Antonio Spurs by 6.2",
-      "minutes_before_tip": 108.5,
+      "minutes_before_tip": 78.5,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:32.421381+00:00"
+      "snapshot_time": "2026-12-02T23:51:32.421645+00:00"
     },
     {
       "event_id": "08eea00093454e2dd82966653810392e",
@@ -61,9 +61,9 @@
       "modeled_ev": "+44.8%",
       "ev_numeric": 0.4480745747928478,
       "model_projection": "Oklahoma City Thunder by 21.3",
-      "minutes_before_tip": 108.5,
+      "minutes_before_tip": 78.5,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:32.421381+00:00"
+      "snapshot_time": "2026-12-02T23:51:32.421645+00:00"
     },
     {
       "event_id": "5facc89070f97fbf6de9a946d1560265",
@@ -115,9 +115,9 @@
       "modeled_ev": "+22.7%",
       "ev_numeric": 0.2265481901439162,
       "model_projection": "Orlando Magic by 3.4",
-      "minutes_before_tip": 108.5,
+      "minutes_before_tip": 78.5,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:32.421381+00:00"
+      "snapshot_time": "2026-12-02T23:51:32.421645+00:00"
     },
     {
       "event_id": "d89cd439ff435e1db83d44923cf86a8b",
@@ -133,27 +133,27 @@
       "modeled_ev": "+16.5%",
       "ev_numeric": 0.1645595290013083,
       "model_projection": "Atlanta Hawks by 9.6",
-      "minutes_before_tip": 108.5,
+      "minutes_before_tip": 78.5,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:32.421381+00:00"
+      "snapshot_time": "2026-12-02T23:51:32.421645+00:00"
     },
     {
       "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
       "away_team": "Los Angeles Lakers",
       "home_team": "New Orleans Pelicans",
       "pick_team": "New Orleans Pelicans",
-      "line": "+8",
+      "line": "+8.5",
       "book": "LowVig.ag",
-      "decimal_odds": "1.97",
-      "model_cover_probability": "52.6%",
-      "sportsbook_fair_probability": "49.4%",
-      "model_edge": "3.2%",
-      "modeled_ev": "+3.6%",
-      "ev_numeric": 0.0356890536415176,
+      "decimal_odds": "1.92",
+      "model_cover_probability": "54.0%",
+      "sportsbook_fair_probability": "50.6%",
+      "model_edge": "3.4%",
+      "modeled_ev": "+3.7%",
+      "ev_numeric": 0.0370344526820758,
       "model_projection": "Los Angeles Lakers by 6.9",
-      "minutes_before_tip": 108.5,
+      "minutes_before_tip": 78.5,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:32.421381+00:00"
+      "snapshot_time": "2026-12-02T23:51:32.421645+00:00"
     }
   ],
   "totals": [
@@ -198,18 +198,18 @@
       "away_team": "Orlando Magic",
       "home_team": "Dallas Mavericks",
       "side": "OVER",
-      "line": "217.5",
-      "book": "Bovada",
+      "line": "218",
+      "book": "MyBookie.ag",
       "decimal_odds": "1.91",
-      "model_probability": "80.4%",
+      "model_probability": "79.7%",
       "sportsbook_fair_probability": "50.0%",
-      "model_edge": "30.4%",
-      "modeled_ev": "+53.6%",
-      "ev_numeric": 0.5355589555283558,
+      "model_edge": "29.7%",
+      "modeled_ev": "+52.2%",
+      "ev_numeric": 0.5215320277437779,
       "model_projection": "233.8 points",
-      "minutes_before_tip": 108.4,
+      "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:36.570183+00:00"
+      "snapshot_time": "2026-12-02T23:51:36.279043+00:00"
     },
     {
       "event_id": "f25c768a00d5a173b1e5e22a7176427c",
@@ -225,9 +225,9 @@
       "modeled_ev": "+51.7%",
       "ev_numeric": 0.5169910240718073,
       "model_projection": "229.3 points",
-      "minutes_before_tip": 108.4,
+      "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:36.570183+00:00"
+      "snapshot_time": "2026-12-02T23:51:36.279043+00:00"
     },
     {
       "event_id": "08eea00093454e2dd82966653810392e",
@@ -243,9 +243,9 @@
       "modeled_ev": "+14.2%",
       "ev_numeric": 0.1420257037943695,
       "model_projection": "228.0 points",
-      "minutes_before_tip": 108.4,
+      "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:36.570183+00:00"
+      "snapshot_time": "2026-12-02T23:51:36.279043+00:00"
     },
     {
       "event_id": "d89cd439ff435e1db83d44923cf86a8b",
@@ -261,9 +261,9 @@
       "modeled_ev": "+12.6%",
       "ev_numeric": 0.1256364749082007,
       "model_projection": "231.3 points",
-      "minutes_before_tip": 108.4,
+      "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:36.570183+00:00"
+      "snapshot_time": "2026-12-02T23:51:36.279043+00:00"
     },
     {
       "event_id": "553f927b33101f213f02080af0b0aa8f",
@@ -290,16 +290,16 @@
       "side": "OVER",
       "line": "222.5",
       "book": "FanDuel",
-      "decimal_odds": "1.91",
+      "decimal_odds": "1.95",
       "model_probability": "54.2%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "4.2%",
-      "modeled_ev": "+3.5%",
-      "ev_numeric": 0.035265197878417,
+      "sportsbook_fair_probability": "49.0%",
+      "model_edge": "5.2%",
+      "modeled_ev": "+5.7%",
+      "ev_numeric": 0.0569461444308446,
       "model_projection": "225.0 points",
-      "minutes_before_tip": 108.4,
+      "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-02T23:21:36.570183+00:00"
+      "snapshot_time": "2026-12-02T23:51:36.279043+00:00"
     }
   ],
   "history": [
