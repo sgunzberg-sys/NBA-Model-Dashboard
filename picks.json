@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 2, 2026 | 6:51 PM ET",
-  "last_updated_iso": "2026-12-02T18:51:39.912475-05:00",
+  "last_updated": "Dec 2, 2026 | 7:51 PM ET",
+  "last_updated_iso": "2026-12-02T19:51:40.115604-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-02",
     "game_count": 11,
-    "spread_signal_count": 8,
-    "total_signal_count": 8,
-    "next_snapshot": "6:55 PM ET",
-    "next_snapshot_iso": "2026-12-02T18:55:00-05:00"
+    "spread_signal_count": 9,
+    "total_signal_count": 9,
+    "next_snapshot": "7:55 PM ET",
+    "next_snapshot_iso": "2026-12-02T19:55:00-05:00"
   },
   "spreads": [
     {
@@ -138,6 +138,24 @@
       "snapshot_time": "2026-12-02T23:51:32.421645+00:00"
     },
     {
+      "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "away_team": "Sacramento Kings",
+      "home_team": "Phoenix Suns",
+      "pick_team": "Phoenix Suns",
+      "line": "-8.5",
+      "book": "BetRivers",
+      "decimal_odds": "1.88",
+      "model_cover_probability": "56.4%",
+      "sportsbook_fair_probability": "50.5%",
+      "model_edge": "5.8%",
+      "modeled_ev": "+6.0%",
+      "ev_numeric": 0.0597034452682075,
+      "model_projection": "Phoenix Suns by 10.7",
+      "minutes_before_tip": 78.5,
+      "game_time": "9:10 PM ET",
+      "snapshot_time": "2026-12-03T00:51:32.888551+00:00"
+    },
+    {
       "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
       "away_team": "Los Angeles Lakers",
       "home_team": "New Orleans Pelicans",
@@ -228,6 +246,24 @@
       "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
       "snapshot_time": "2026-12-02T23:51:36.279043+00:00"
+    },
+    {
+      "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "away_team": "Sacramento Kings",
+      "home_team": "Phoenix Suns",
+      "side": "OVER",
+      "line": "221",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "model_probability": "62.4%",
+      "sportsbook_fair_probability": "50.0%",
+      "model_edge": "12.4%",
+      "modeled_ev": "+20.4%",
+      "ev_numeric": 0.2035924112607099,
+      "model_projection": "227.3 points",
+      "minutes_before_tip": 78.4,
+      "game_time": "9:10 PM ET",
+      "snapshot_time": "2026-12-03T00:51:36.741959+00:00"
     },
     {
       "event_id": "08eea00093454e2dd82966653810392e",
