@@ -1,34 +1,16 @@
 {
-  "last_updated": "Dec 2, 2026 | 9:56 PM ET",
-  "last_updated_iso": "2026-12-02T21:56:27.161878-05:00",
+  "last_updated": "Dec 2, 2026 | 10:00 PM ET",
+  "last_updated_iso": "2026-12-02T22:00:13.959166-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-02",
     "game_count": 11,
-    "spread_signal_count": 9,
-    "total_signal_count": 9,
+    "spread_signal_count": 7,
+    "total_signal_count": 7,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
   "spreads": [
-    {
-      "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
-      "away_team": "Memphis Grizzlies",
-      "home_team": "Detroit Pistons",
-      "pick_team": "Detroit Pistons",
-      "line": "-3.5",
-      "book": "BetRivers",
-      "decimal_odds": "1.93",
-      "model_cover_probability": "87.1%",
-      "sportsbook_fair_probability": "49.3%",
-      "model_edge": "37.8%",
-      "modeled_ev": "+68.1%",
-      "ev_numeric": 0.681279982555604,
-      "model_projection": "Detroit Pistons by 20.1",
-      "minutes_before_tip": 78.4,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-02T22:51:37.574864+00:00"
-    },
     {
       "event_id": "f25c768a00d5a173b1e5e22a7176427c",
       "away_team": "Toronto Raptors",
@@ -82,24 +64,6 @@
       "minutes_before_tip": 78.5,
       "game_time": "7:40 PM ET",
       "snapshot_time": "2026-12-02T23:21:32.421381+00:00"
-    },
-    {
-      "event_id": "553f927b33101f213f02080af0b0aa8f",
-      "away_team": "Denver Nuggets",
-      "home_team": "Philadelphia 76ers",
-      "pick_team": "Philadelphia 76ers",
-      "line": "+8",
-      "book": "BetUS",
-      "decimal_odds": "1.95",
-      "model_cover_probability": "67.4%",
-      "sportsbook_fair_probability": "49.0%",
-      "model_edge": "18.4%",
-      "modeled_ev": "+31.4%",
-      "ev_numeric": 0.3143153074574792,
-      "model_projection": "Denver Nuggets by 2.0",
-      "minutes_before_tip": 78.4,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-02T22:51:37.574864+00:00"
     },
     {
       "event_id": "f329f72e7960849140f1eff6f520faec",
@@ -194,24 +158,6 @@
       "snapshot_time": "2026-12-02T23:21:36.570183+00:00"
     },
     {
-      "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
-      "away_team": "Memphis Grizzlies",
-      "home_team": "Detroit Pistons",
-      "side": "OVER",
-      "line": "215.5",
-      "book": "DraftKings",
-      "decimal_odds": "1.95",
-      "model_probability": "81.1%",
-      "sportsbook_fair_probability": "49.0%",
-      "model_edge": "32.1%",
-      "modeled_ev": "+58.1%",
-      "ev_numeric": 0.5812423500611994,
-      "model_projection": "232.3 points",
-      "minutes_before_tip": 78.3,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-02T22:51:41.729985+00:00"
-    },
-    {
       "event_id": "f329f72e7960849140f1eff6f520faec",
       "away_team": "Orlando Magic",
       "home_team": "Dallas Mavericks",
@@ -302,24 +248,6 @@
       "snapshot_time": "2026-12-02T23:51:36.279043+00:00"
     },
     {
-      "event_id": "553f927b33101f213f02080af0b0aa8f",
-      "away_team": "Denver Nuggets",
-      "home_team": "Philadelphia 76ers",
-      "side": "OVER",
-      "line": "227.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "model_probability": "57.5%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "7.5%",
-      "modeled_ev": "+11.1%",
-      "ev_numeric": 0.1106752345981232,
-      "model_projection": "231.4 points",
-      "minutes_before_tip": 78.3,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-02T22:51:41.729985+00:00"
-    },
-    {
       "event_id": "4e780cd917acc3de4a557ee4e415de25",
       "away_team": "New York Knicks",
       "home_team": "Milwaukee Bucks",
@@ -339,6 +267,78 @@
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "553f927b33101f213f02080af0b0aa8f",
+      "game_date": "2026-12-02",
+      "commence_time": "2026-12-03 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Denver Nuggets",
+      "home_team": "Philadelphia 76ers",
+      "selection": "Philadelphia 76ers",
+      "line": "+8",
+      "book": "BetUS",
+      "decimal_odds": "1.95",
+      "result": "WIN",
+      "pnl": "+0.95",
+      "home_pts": 119,
+      "away_pts": 103,
+      "minutes_before_tip": 78.4
+    },
+    {
+      "market": "Spread",
+      "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+      "game_date": "2026-12-02",
+      "commence_time": "2026-12-03 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Memphis Grizzlies",
+      "home_team": "Detroit Pistons",
+      "selection": "Detroit Pistons",
+      "line": "-3.5",
+      "book": "BetRivers",
+      "decimal_odds": "1.93",
+      "result": "WIN",
+      "pnl": "+0.93",
+      "home_pts": 97,
+      "away_pts": 89,
+      "minutes_before_tip": 78.4
+    },
+    {
+      "market": "Total",
+      "event_id": "553f927b33101f213f02080af0b0aa8f",
+      "game_date": "2026-12-02",
+      "commence_time": "2026-12-03 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Denver Nuggets",
+      "home_team": "Philadelphia 76ers",
+      "selection": "OVER",
+      "line": "227.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 119,
+      "away_pts": 103,
+      "minutes_before_tip": 78.3
+    },
+    {
+      "market": "Total",
+      "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+      "game_date": "2026-12-02",
+      "commence_time": "2026-12-03 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Memphis Grizzlies",
+      "home_team": "Detroit Pistons",
+      "selection": "OVER",
+      "line": "215.5",
+      "book": "DraftKings",
+      "decimal_odds": "1.95",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 97,
+      "away_pts": 89,
+      "minutes_before_tip": 78.3
+    },
     {
       "market": "Total",
       "event_id": "88fb69b40d4a7179985fb13ef4952d2e",
@@ -2066,103 +2066,31 @@
       "home_pts": 133,
       "away_pts": 94,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "3c93e4724d36d796aed71c0ca4055b1b",
-      "game_date": "2026-11-12",
-      "commence_time": "2026-11-13 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Dallas Mavericks",
-      "home_team": "Minnesota Timberwolves",
-      "selection": "OVER",
-      "line": "226.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.98",
-      "result": "WIN",
-      "pnl": "+0.98",
-      "home_pts": 133,
-      "away_pts": 94,
-      "minutes_before_tip": 78.3
-    },
-    {
-      "market": "Spread",
-      "event_id": "d5c5ae8d56762b45d1ec4b85337878f3",
-      "game_date": "2026-11-12",
-      "commence_time": "2026-11-13 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Detroit Pistons",
-      "home_team": "Washington Wizards",
-      "selection": "Detroit Pistons",
-      "line": "-10.5",
-      "book": "DraftKings",
-      "decimal_odds": "1.97",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 140,
-      "away_pts": 144,
-      "minutes_before_tip": 73.5
-    },
-    {
-      "market": "Spread",
-      "event_id": "a98ff1ab79feb59277d989c656f16144",
-      "game_date": "2026-11-12",
-      "commence_time": "2026-11-13 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Toronto Raptors",
-      "home_team": "Philadelphia 76ers",
-      "selection": "Toronto Raptors",
-      "line": "+7",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.99",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 123,
-      "away_pts": 112,
-      "minutes_before_tip": 73.5
-    },
-    {
-      "market": "Total",
-      "event_id": "d5c5ae8d56762b45d1ec4b85337878f3",
-      "game_date": "2026-11-12",
-      "commence_time": "2026-11-13 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Detroit Pistons",
-      "home_team": "Washington Wizards",
-      "selection": "OVER",
-      "line": "222.5",
-      "book": "FanDuel",
-      "decimal_odds": "1.91",
-      "result": "WIN",
-      "pnl": "+0.91",
-      "home_pts": 140,
-      "away_pts": 144,
-      "minutes_before_tip": 73.4
     }
   ],
   "performance": {
-    "spread_record": "82-83-1",
-    "spread_roi": "-3.0%",
-    "totals_record": "79-83-0",
-    "totals_roi": "-5.8%",
+    "spread_record": "84-83-1",
+    "spread_roi": "-1.9%",
+    "totals_record": "79-85-0",
+    "totals_roi": "-7.0%",
     "periods": {
       "7": {
-        "spread_record": "3-3-0",
-        "spread_roi": "-1.8%",
-        "totals_record": "5-3-0",
-        "totals_roi": "20.1%"
+        "spread_record": "5-3-0",
+        "spread_roi": "22.1%",
+        "totals_record": "5-5-0",
+        "totals_roi": "-3.9%"
       },
       "30": {
-        "spread_record": "56-50-1",
-        "spread_roi": "3.1%",
-        "totals_record": "52-57-0",
-        "totals_roi": "-8.0%"
+        "spread_record": "58-50-1",
+        "spread_roi": "4.7%",
+        "totals_record": "52-59-0",
+        "totals_roi": "-9.6%"
       },
       "All": {
-        "spread_record": "82-83-1",
-        "spread_roi": "-3.0%",
-        "totals_record": "79-83-0",
-        "totals_roi": "-5.8%"
+        "spread_record": "84-83-1",
+        "spread_roi": "-1.9%",
+        "totals_record": "79-85-0",
+        "totals_roi": "-7.0%"
       }
     }
   },
@@ -2170,13 +2098,13 @@
     {
       "edge_range": "0-10%",
       "spread_record": "28-36-0",
-      "total_record": "24-27-0",
-      "combined_record": "52-63-0",
-      "combined_win_rate": "45.2%",
-      "combined_roi": "-12.6%",
+      "total_record": "24-28-0",
+      "combined_record": "52-64-0",
+      "combined_win_rate": "44.8%",
+      "combined_roi": "-13.4%",
       "spread_n": 64,
-      "total_n": 51,
-      "combined_n": 115
+      "total_n": 52,
+      "combined_n": 116
     },
     {
       "edge_range": "10-15%",
@@ -2191,25 +2119,25 @@
     },
     {
       "edge_range": "15-20%",
-      "spread_record": "14-19-0",
+      "spread_record": "15-19-0",
       "total_record": "13-16-0",
-      "combined_record": "27-35-0",
-      "combined_win_rate": "43.5%",
-      "combined_roi": "-15.3%",
-      "spread_n": 33,
+      "combined_record": "28-35-0",
+      "combined_win_rate": "44.4%",
+      "combined_roi": "-13.6%",
+      "spread_n": 34,
       "total_n": 29,
-      "combined_n": 62
+      "combined_n": 63
     },
     {
       "edge_range": "20%+",
-      "spread_record": "18-17-0",
-      "total_record": "14-14-0",
-      "combined_record": "32-31-0",
+      "spread_record": "19-17-0",
+      "total_record": "14-15-0",
+      "combined_record": "33-32-0",
       "combined_win_rate": "50.8%",
       "combined_roi": "-1.2%",
-      "spread_n": 35,
-      "total_n": 28,
-      "combined_n": 63
+      "spread_n": 36,
+      "total_n": 29,
+      "combined_n": 65
     }
   ]
 }
