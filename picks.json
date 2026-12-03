@@ -1,34 +1,16 @@
 {
-  "last_updated": "Dec 3, 2026 | 6:22 PM ET",
-  "last_updated_iso": "2026-12-03T18:22:01.651706-05:00",
+  "last_updated": "Dec 3, 2026 | 6:51 PM ET",
+  "last_updated_iso": "2026-12-03T18:51:53.218197-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-03",
     "game_count": 3,
     "spread_signal_count": 2,
     "total_signal_count": 2,
-    "next_snapshot": "6:25 PM ET",
-    "next_snapshot_iso": "2026-12-03T18:25:00-05:00"
+    "next_snapshot": "6:55 PM ET",
+    "next_snapshot_iso": "2026-12-03T18:55:00-05:00"
   },
   "spreads": [
-    {
-      "event_id": "3501807d08043d51846c1b0560635af4",
-      "away_team": "Cleveland Cavaliers",
-      "home_team": "Chicago Bulls",
-      "pick_team": "Cleveland Cavaliers",
-      "line": "-4",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.94",
-      "model_cover_probability": "60.2%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "10.2%",
-      "modeled_ev": "+16.7%",
-      "ev_numeric": 0.1671303968600086,
-      "model_projection": "Cleveland Cavaliers by 7.0",
-      "minutes_before_tip": 108.3,
-      "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-03T23:21:44.855475+00:00"
-    },
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
       "away_team": "Washington Wizards",
@@ -46,6 +28,24 @@
       "minutes_before_tip": 78.3,
       "game_time": "7:40 PM ET",
       "snapshot_time": "2026-12-03T23:21:44.855475+00:00"
+    },
+    {
+      "event_id": "3501807d08043d51846c1b0560635af4",
+      "away_team": "Cleveland Cavaliers",
+      "home_team": "Chicago Bulls",
+      "pick_team": "Cleveland Cavaliers",
+      "line": "-4",
+      "book": "BetUS",
+      "decimal_odds": "1.87",
+      "model_cover_probability": "60.2%",
+      "sportsbook_fair_probability": "51.0%",
+      "model_edge": "9.1%",
+      "modeled_ev": "+12.5%",
+      "ev_numeric": 0.1250174443959877,
+      "model_projection": "Cleveland Cavaliers by 7.0",
+      "minutes_before_tip": 78.3,
+      "game_time": "8:10 PM ET",
+      "snapshot_time": "2026-12-03T23:51:41.529189+00:00"
     }
   ],
   "totals": [
@@ -72,18 +72,18 @@
       "away_team": "Cleveland Cavaliers",
       "home_team": "Chicago Bulls",
       "side": "UNDER",
-      "line": "236",
-      "book": "MyBookie.ag",
-      "decimal_odds": "1.91",
-      "model_probability": "55.5%",
+      "line": "237",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "model_probability": "57.7%",
       "sportsbook_fair_probability": "50.0%",
-      "model_edge": "5.5%",
-      "modeled_ev": "+5.9%",
-      "ev_numeric": 0.0594226846185229,
+      "model_edge": "7.7%",
+      "modeled_ev": "+11.4%",
+      "ev_numeric": 0.1138249694002448,
       "model_projection": "234.0 points",
-      "minutes_before_tip": 108.1,
+      "minutes_before_tip": 78.2,
       "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-03T23:21:52.642612+00:00"
+      "snapshot_time": "2026-12-03T23:51:47.351837+00:00"
     }
   ],
   "history": [
