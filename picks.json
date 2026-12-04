@@ -1,56 +1,54 @@
 {
-  "last_updated": "Dec 3, 2026 | 11:00 PM ET",
-  "last_updated_iso": "2026-12-03T23:00:09.043636-05:00",
+  "last_updated": "Dec 4, 2026 | 1:00 AM ET",
+  "last_updated_iso": "2026-12-04T01:00:07.472729-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-03",
     "game_count": 3,
-    "spread_signal_count": 1,
-    "total_signal_count": 1,
+    "spread_signal_count": 0,
+    "total_signal_count": 0,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
-  "spreads": [
+  "spreads": [],
+  "totals": [],
+  "history": [
     {
+      "market": "Spread",
       "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
+      "game_date": "2026-12-03",
+      "commence_time": "2026-12-04 03:10:00+00:00",
+      "game_time": "10:10 PM ET",
       "away_team": "Utah Jazz",
       "home_team": "Portland Trail Blazers",
-      "pick_team": "Portland Trail Blazers",
+      "selection": "Portland Trail Blazers",
       "line": "-10.5",
       "book": "FanDuel",
       "decimal_odds": "1.95",
-      "model_cover_probability": "65.0%",
-      "sportsbook_fair_probability": "49.0%",
-      "model_edge": "16.0%",
-      "modeled_ev": "+26.8%",
-      "ev_numeric": 0.2675425207152203,
-      "model_projection": "Portland Trail Blazers by 15.8",
-      "minutes_before_tip": 78.3,
-      "game_time": "10:10 PM ET",
-      "snapshot_time": "2026-12-04T01:51:44.609777+00:00"
-    }
-  ],
-  "totals": [
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 118,
+      "away_pts": 109,
+      "minutes_before_tip": 78.3
+    },
     {
+      "market": "Total",
       "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
+      "game_date": "2026-12-03",
+      "commence_time": "2026-12-04 03:10:00+00:00",
+      "game_time": "10:10 PM ET",
       "away_team": "Utah Jazz",
       "home_team": "Portland Trail Blazers",
-      "side": "OVER",
+      "selection": "OVER",
       "line": "226.5",
       "book": "BetMGM",
       "decimal_odds": "1.98",
-      "model_probability": "62.9%",
-      "sportsbook_fair_probability": "48.6%",
-      "model_edge": "14.3%",
-      "modeled_ev": "+24.5%",
-      "ev_numeric": 0.2452753977968176,
-      "model_projection": "233.0 points",
-      "minutes_before_tip": 78.1,
-      "game_time": "10:10 PM ET",
-      "snapshot_time": "2026-12-04T01:51:56.742375+00:00"
-    }
-  ],
-  "history": [
+      "result": "WIN",
+      "pnl": "+0.98",
+      "home_pts": 118,
+      "away_pts": 109,
+      "minutes_before_tip": 78.1
+    },
     {
       "market": "Spread",
       "event_id": "3501807d08043d51846c1b0560635af4",
@@ -1814,67 +1812,31 @@
       "home_pts": 137,
       "away_pts": 117,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Spread",
-      "event_id": "2cc2c254049b0bd0a6219f70cbb0b69a",
-      "game_date": "2026-11-14",
-      "commence_time": "2026-11-15 00:40:00+00:00",
-      "game_time": "7:40 PM ET",
-      "away_team": "Dallas Mavericks",
-      "home_team": "Cleveland Cavaliers",
-      "selection": "Cleveland Cavaliers",
-      "line": "+8",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.99",
-      "result": "WIN",
-      "pnl": "+0.99",
-      "home_pts": 127,
-      "away_pts": 117,
-      "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "2cc2c254049b0bd0a6219f70cbb0b69a",
-      "game_date": "2026-11-14",
-      "commence_time": "2026-11-15 00:40:00+00:00",
-      "game_time": "7:40 PM ET",
-      "away_team": "Dallas Mavericks",
-      "home_team": "Cleveland Cavaliers",
-      "selection": "OVER",
-      "line": "226.5",
-      "book": "BetRivers",
-      "decimal_odds": "1.93",
-      "result": "WIN",
-      "pnl": "+0.93",
-      "home_pts": 127,
-      "away_pts": 117,
-      "minutes_before_tip": 78.4
     }
   ],
   "performance": {
-    "spread_record": "90-86-1",
-    "spread_roi": "-0.4%",
-    "totals_record": "84-89-0",
-    "totals_roi": "-6.3%",
+    "spread_record": "90-87-1",
+    "spread_roi": "-0.9%",
+    "totals_record": "85-89-0",
+    "totals_roi": "-5.7%",
     "periods": {
       "7": {
-        "spread_record": "11-6-0",
-        "spread_roi": "25.1%",
-        "totals_record": "10-9-0",
-        "totals_roi": "1.2%"
+        "spread_record": "11-7-0",
+        "spread_roi": "18.1%",
+        "totals_record": "11-9-0",
+        "totals_roi": "6.0%"
       },
       "30": {
-        "spread_record": "64-53-1",
-        "spread_roi": "6.5%",
-        "totals_record": "57-63-0",
-        "totals_roi": "-8.4%"
+        "spread_record": "58-47-1",
+        "spread_roi": "7.5%",
+        "totals_record": "52-57-0",
+        "totals_roi": "-8.0%"
       },
       "All": {
-        "spread_record": "90-86-1",
-        "spread_roi": "-0.4%",
-        "totals_record": "84-89-0",
-        "totals_roi": "-6.3%"
+        "spread_record": "90-87-1",
+        "spread_roi": "-0.9%",
+        "totals_record": "85-89-0",
+        "totals_roi": "-5.7%"
       }
     }
   },
@@ -1893,24 +1855,24 @@
     {
       "edge_range": "10-15%",
       "spread_record": "23-12-1",
-      "total_record": "28-27-0",
-      "combined_record": "51-39-1",
-      "combined_win_rate": "56.7%",
-      "combined_roi": "+10.1%",
+      "total_record": "29-27-0",
+      "combined_record": "52-39-1",
+      "combined_win_rate": "57.1%",
+      "combined_roi": "+11.0%",
       "spread_n": 36,
-      "total_n": 55,
-      "combined_n": 91
+      "total_n": 56,
+      "combined_n": 92
     },
     {
       "edge_range": "15-20%",
-      "spread_record": "15-19-0",
+      "spread_record": "15-20-0",
       "total_record": "13-16-0",
-      "combined_record": "28-35-0",
-      "combined_win_rate": "44.4%",
-      "combined_roi": "-13.6%",
-      "spread_n": 34,
+      "combined_record": "28-36-0",
+      "combined_win_rate": "43.8%",
+      "combined_roi": "-14.9%",
+      "spread_n": 35,
       "total_n": 29,
-      "combined_n": 63
+      "combined_n": 64
     },
     {
       "edge_range": "20%+",
