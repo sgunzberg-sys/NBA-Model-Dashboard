@@ -1,12 +1,12 @@
 {
-  "last_updated": "Dec 3, 2026 | 9:00 PM ET",
-  "last_updated_iso": "2026-12-03T21:00:17.542195-05:00",
+  "last_updated": "Dec 3, 2026 | 10:30 PM ET",
+  "last_updated_iso": "2026-12-03T22:30:08.532862-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-03",
     "game_count": 3,
-    "spread_signal_count": 3,
-    "total_signal_count": 3,
+    "spread_signal_count": 2,
+    "total_signal_count": 2,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
@@ -28,24 +28,6 @@
       "minutes_before_tip": 78.3,
       "game_time": "10:10 PM ET",
       "snapshot_time": "2026-12-04T01:51:44.609777+00:00"
-    },
-    {
-      "event_id": "8710b631f69438db26a552b01d05929e",
-      "away_team": "Washington Wizards",
-      "home_team": "Miami Heat",
-      "pick_team": "Miami Heat",
-      "line": "-10.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.99",
-      "model_cover_probability": "56.8%",
-      "sportsbook_fair_probability": "48.8%",
-      "model_edge": "7.9%",
-      "modeled_ev": "+13.0%",
-      "ev_numeric": 0.1295180985608373,
-      "model_projection": "Miami Heat by 12.8",
-      "minutes_before_tip": 78.3,
-      "game_time": "7:40 PM ET",
-      "snapshot_time": "2026-12-03T23:21:44.855475+00:00"
     },
     {
       "event_id": "3501807d08043d51846c1b0560635af4",
@@ -86,24 +68,6 @@
       "snapshot_time": "2026-12-04T01:51:56.742375+00:00"
     },
     {
-      "event_id": "8710b631f69438db26a552b01d05929e",
-      "away_team": "Washington Wizards",
-      "home_team": "Miami Heat",
-      "side": "OVER",
-      "line": "230.5",
-      "book": "BetUS",
-      "decimal_odds": "1.91",
-      "model_probability": "59.0%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "9.0%",
-      "modeled_ev": "+12.6%",
-      "ev_numeric": 0.126440228478172,
-      "model_projection": "235.1 points",
-      "minutes_before_tip": 78.1,
-      "game_time": "7:40 PM ET",
-      "snapshot_time": "2026-12-03T23:21:52.642612+00:00"
-    },
-    {
       "event_id": "3501807d08043d51846c1b0560635af4",
       "away_team": "Cleveland Cavaliers",
       "home_team": "Chicago Bulls",
@@ -123,6 +87,42 @@
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "8710b631f69438db26a552b01d05929e",
+      "game_date": "2026-12-03",
+      "commence_time": "2026-12-04 00:40:00+00:00",
+      "game_time": "7:40 PM ET",
+      "away_team": "Washington Wizards",
+      "home_team": "Miami Heat",
+      "selection": "Miami Heat",
+      "line": "-10.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.99",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 125,
+      "away_pts": 121,
+      "minutes_before_tip": 78.3
+    },
+    {
+      "market": "Total",
+      "event_id": "8710b631f69438db26a552b01d05929e",
+      "game_date": "2026-12-03",
+      "commence_time": "2026-12-04 00:40:00+00:00",
+      "game_time": "7:40 PM ET",
+      "away_team": "Washington Wizards",
+      "home_team": "Miami Heat",
+      "selection": "OVER",
+      "line": "230.5",
+      "book": "BetUS",
+      "decimal_odds": "1.91",
+      "result": "WIN",
+      "pnl": "+0.91",
+      "home_pts": 125,
+      "away_pts": 121,
+      "minutes_before_tip": 78.1
+    },
     {
       "market": "Spread",
       "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
@@ -1886,81 +1886,45 @@
       "home_pts": 107,
       "away_pts": 120,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Spread",
-      "event_id": "1fae7f34ec6035dffa74feb148ee26c7",
-      "game_date": "2026-11-13",
-      "commence_time": "2026-11-14 02:40:00+00:00",
-      "game_time": "9:40 PM ET",
-      "away_team": "Golden State Warriors",
-      "home_team": "San Antonio Spurs",
-      "selection": "San Antonio Spurs",
-      "line": "-12",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.94",
-      "result": "WIN",
-      "pnl": "+0.94",
-      "home_pts": 123,
-      "away_pts": 85,
-      "minutes_before_tip": 78.5
-    },
-    {
-      "market": "Total",
-      "event_id": "1fae7f34ec6035dffa74feb148ee26c7",
-      "game_date": "2026-11-13",
-      "commence_time": "2026-11-14 02:40:00+00:00",
-      "game_time": "9:40 PM ET",
-      "away_team": "Golden State Warriors",
-      "home_team": "San Antonio Spurs",
-      "selection": "OVER",
-      "line": "216",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 123,
-      "away_pts": 85,
-      "minutes_before_tip": 78.4
     }
   ],
   "performance": {
-    "spread_record": "89-85-1",
-    "spread_roi": "-0.3%",
-    "totals_record": "82-89-0",
-    "totals_roi": "-7.4%",
+    "spread_record": "89-86-1",
+    "spread_roi": "-0.9%",
+    "totals_record": "83-89-0",
+    "totals_roi": "-6.8%",
     "periods": {
       "7": {
-        "spread_record": "10-5-0",
-        "spread_roi": "29.3%",
-        "totals_record": "8-9-0",
-        "totals_roi": "-9.5%"
+        "spread_record": "10-6-0",
+        "spread_roi": "21.2%",
+        "totals_record": "9-9-0",
+        "totals_roi": "-3.9%"
       },
       "30": {
-        "spread_record": "63-52-1",
-        "spread_roi": "6.7%",
-        "totals_record": "55-63-0",
-        "totals_roi": "-10.1%"
+        "spread_record": "63-53-1",
+        "spread_roi": "5.8%",
+        "totals_record": "56-63-0",
+        "totals_roi": "-9.3%"
       },
       "All": {
-        "spread_record": "89-85-1",
-        "spread_roi": "-0.3%",
-        "totals_record": "82-89-0",
-        "totals_roi": "-7.4%"
+        "spread_record": "89-86-1",
+        "spread_roi": "-0.9%",
+        "totals_record": "83-89-0",
+        "totals_roi": "-6.8%"
       }
     }
   },
   "edge_performance": [
     {
       "edge_range": "0-10%",
-      "spread_record": "30-36-0",
-      "total_record": "26-29-0",
-      "combined_record": "56-65-0",
+      "spread_record": "30-37-0",
+      "total_record": "27-29-0",
+      "combined_record": "57-66-0",
       "combined_win_rate": "46.3%",
-      "combined_roi": "-10.6%",
-      "spread_n": 66,
-      "total_n": 55,
-      "combined_n": 121
+      "combined_roi": "-10.5%",
+      "spread_n": 67,
+      "total_n": 56,
+      "combined_n": 123
     },
     {
       "edge_range": "10-15%",
