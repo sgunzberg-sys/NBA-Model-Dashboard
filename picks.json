@@ -1,12 +1,12 @@
 {
-  "last_updated": "Dec 3, 2026 | 10:30 PM ET",
-  "last_updated_iso": "2026-12-03T22:30:08.532862-05:00",
+  "last_updated": "Dec 3, 2026 | 11:00 PM ET",
+  "last_updated_iso": "2026-12-03T23:00:09.043636-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-03",
     "game_count": 3,
-    "spread_signal_count": 2,
-    "total_signal_count": 2,
+    "spread_signal_count": 1,
+    "total_signal_count": 1,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
@@ -28,24 +28,6 @@
       "minutes_before_tip": 78.3,
       "game_time": "10:10 PM ET",
       "snapshot_time": "2026-12-04T01:51:44.609777+00:00"
-    },
-    {
-      "event_id": "3501807d08043d51846c1b0560635af4",
-      "away_team": "Cleveland Cavaliers",
-      "home_team": "Chicago Bulls",
-      "pick_team": "Cleveland Cavaliers",
-      "line": "-4",
-      "book": "BetUS",
-      "decimal_odds": "1.87",
-      "model_cover_probability": "60.2%",
-      "sportsbook_fair_probability": "51.0%",
-      "model_edge": "9.1%",
-      "modeled_ev": "+12.5%",
-      "ev_numeric": 0.1250174443959877,
-      "model_projection": "Cleveland Cavaliers by 7.0",
-      "minutes_before_tip": 78.3,
-      "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-03T23:51:41.529189+00:00"
     }
   ],
   "totals": [
@@ -66,27 +48,45 @@
       "minutes_before_tip": 78.1,
       "game_time": "10:10 PM ET",
       "snapshot_time": "2026-12-04T01:51:56.742375+00:00"
-    },
-    {
-      "event_id": "3501807d08043d51846c1b0560635af4",
-      "away_team": "Cleveland Cavaliers",
-      "home_team": "Chicago Bulls",
-      "side": "UNDER",
-      "line": "237",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "model_probability": "57.7%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "7.7%",
-      "modeled_ev": "+11.4%",
-      "ev_numeric": 0.1138249694002448,
-      "model_projection": "234.0 points",
-      "minutes_before_tip": 78.2,
-      "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-03T23:51:47.351837+00:00"
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "3501807d08043d51846c1b0560635af4",
+      "game_date": "2026-12-03",
+      "commence_time": "2026-12-04 01:10:00+00:00",
+      "game_time": "8:10 PM ET",
+      "away_team": "Cleveland Cavaliers",
+      "home_team": "Chicago Bulls",
+      "selection": "Cleveland Cavaliers",
+      "line": "-4",
+      "book": "BetUS",
+      "decimal_odds": "1.87",
+      "result": "WIN",
+      "pnl": "+0.87",
+      "home_pts": 104,
+      "away_pts": 116,
+      "minutes_before_tip": 78.3
+    },
+    {
+      "market": "Total",
+      "event_id": "3501807d08043d51846c1b0560635af4",
+      "game_date": "2026-12-03",
+      "commence_time": "2026-12-04 01:10:00+00:00",
+      "game_time": "8:10 PM ET",
+      "away_team": "Cleveland Cavaliers",
+      "home_team": "Chicago Bulls",
+      "selection": "UNDER",
+      "line": "237",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "result": "WIN",
+      "pnl": "+0.93",
+      "home_pts": 104,
+      "away_pts": 116,
+      "minutes_before_tip": 78.2
+    },
     {
       "market": "Spread",
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -1850,81 +1850,45 @@
       "home_pts": 127,
       "away_pts": 117,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "5344669fd560d317ffaee0a1d16be7c8",
-      "game_date": "2026-11-13",
-      "commence_time": "2026-11-14 03:40:00+00:00",
-      "game_time": "10:40 PM ET",
-      "away_team": "Oklahoma City Thunder",
-      "home_team": "LA Clippers",
-      "selection": "OVER",
-      "line": "221.5",
-      "book": "FanDuel",
-      "decimal_odds": "1.91",
-      "result": "WIN",
-      "pnl": "+0.91",
-      "home_pts": 113,
-      "away_pts": 112,
-      "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "a51c350318d7570c2b74af08eedb9fcd",
-      "game_date": "2026-11-13",
-      "commence_time": "2026-11-14 03:10:00+00:00",
-      "game_time": "10:10 PM ET",
-      "away_team": "Portland Trail Blazers",
-      "home_team": "Sacramento Kings",
-      "selection": "UNDER",
-      "line": "230.5",
-      "book": "BetRivers",
-      "decimal_odds": "1.88",
-      "result": "WIN",
-      "pnl": "+0.88",
-      "home_pts": 107,
-      "away_pts": 120,
-      "minutes_before_tip": 78.4
     }
   ],
   "performance": {
-    "spread_record": "89-86-1",
-    "spread_roi": "-0.9%",
-    "totals_record": "83-89-0",
-    "totals_roi": "-6.8%",
+    "spread_record": "90-86-1",
+    "spread_roi": "-0.4%",
+    "totals_record": "84-89-0",
+    "totals_roi": "-6.3%",
     "periods": {
       "7": {
-        "spread_record": "10-6-0",
-        "spread_roi": "21.2%",
-        "totals_record": "9-9-0",
-        "totals_roi": "-3.9%"
+        "spread_record": "11-6-0",
+        "spread_roi": "25.1%",
+        "totals_record": "10-9-0",
+        "totals_roi": "1.2%"
       },
       "30": {
-        "spread_record": "63-53-1",
-        "spread_roi": "5.8%",
-        "totals_record": "56-63-0",
-        "totals_roi": "-9.3%"
+        "spread_record": "64-53-1",
+        "spread_roi": "6.5%",
+        "totals_record": "57-63-0",
+        "totals_roi": "-8.4%"
       },
       "All": {
-        "spread_record": "89-86-1",
-        "spread_roi": "-0.9%",
-        "totals_record": "83-89-0",
-        "totals_roi": "-6.8%"
+        "spread_record": "90-86-1",
+        "spread_roi": "-0.4%",
+        "totals_record": "84-89-0",
+        "totals_roi": "-6.3%"
       }
     }
   },
   "edge_performance": [
     {
       "edge_range": "0-10%",
-      "spread_record": "30-37-0",
-      "total_record": "27-29-0",
-      "combined_record": "57-66-0",
-      "combined_win_rate": "46.3%",
-      "combined_roi": "-10.5%",
-      "spread_n": 67,
-      "total_n": 56,
-      "combined_n": 123
+      "spread_record": "31-37-0",
+      "total_record": "28-29-0",
+      "combined_record": "59-66-0",
+      "combined_win_rate": "47.2%",
+      "combined_roi": "-8.9%",
+      "spread_n": 68,
+      "total_n": 57,
+      "combined_n": 125
     },
     {
       "edge_range": "10-15%",
