@@ -1,17 +1,55 @@
 {
-  "last_updated": "Dec 4, 2026 | 9:01 AM ET",
-  "last_updated_iso": "2026-12-04T09:01:31.363070-05:00",
+  "last_updated": "Dec 4, 2026 | 5:51 PM ET",
+  "last_updated_iso": "2026-12-04T17:51:42.866840-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-04",
     "game_count": 2,
-    "spread_signal_count": 0,
-    "total_signal_count": 0,
+    "spread_signal_count": 1,
+    "total_signal_count": 1,
     "next_snapshot": "5:55 PM ET",
     "next_snapshot_iso": "2026-12-04T17:55:00-05:00"
   },
-  "spreads": [],
-  "totals": [],
+  "spreads": [
+    {
+      "event_id": "9a5909940102f54ed4492ad19236373b",
+      "away_team": "Philadelphia 76ers",
+      "home_team": "Atlanta Hawks",
+      "pick_team": "Atlanta Hawks",
+      "line": "+1",
+      "book": "Bovada",
+      "decimal_odds": "1.95",
+      "model_cover_probability": "65.9%",
+      "sportsbook_fair_probability": "49.0%",
+      "model_edge": "17.0%",
+      "modeled_ev": "+28.5%",
+      "ev_numeric": 0.2854012211077191,
+      "model_projection": "Atlanta Hawks by 4.5",
+      "minutes_before_tip": 78.4,
+      "game_time": "7:10 PM ET",
+      "snapshot_time": "2026-12-04T22:51:33.997253+00:00"
+    }
+  ],
+  "totals": [
+    {
+      "event_id": "9a5909940102f54ed4492ad19236373b",
+      "away_team": "Philadelphia 76ers",
+      "home_team": "Atlanta Hawks",
+      "side": "OVER",
+      "line": "225.5",
+      "book": "FanDuel",
+      "decimal_odds": "1.88",
+      "model_probability": "58.1%",
+      "sportsbook_fair_probability": "50.8%",
+      "model_edge": "7.3%",
+      "modeled_ev": "+9.3%",
+      "ev_numeric": 0.0926397388820888,
+      "model_projection": "229.7 points",
+      "minutes_before_tip": 78.4,
+      "game_time": "7:10 PM ET",
+      "snapshot_time": "2026-12-04T22:51:38.101489+00:00"
+    }
+  ],
   "history": [
     {
       "market": "Spread",
