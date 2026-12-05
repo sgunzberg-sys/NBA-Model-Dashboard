@@ -1,34 +1,16 @@
 {
-  "last_updated": "Dec 4, 2026 | 8:30 PM ET",
-  "last_updated_iso": "2026-12-04T20:30:09.636469-05:00",
+  "last_updated": "Dec 4, 2026 | 10:00 PM ET",
+  "last_updated_iso": "2026-12-04T22:00:09.085220-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-04",
     "game_count": 2,
-    "spread_signal_count": 2,
-    "total_signal_count": 2,
+    "spread_signal_count": 1,
+    "total_signal_count": 1,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
   "spreads": [
-    {
-      "event_id": "9a5909940102f54ed4492ad19236373b",
-      "away_team": "Philadelphia 76ers",
-      "home_team": "Atlanta Hawks",
-      "pick_team": "Atlanta Hawks",
-      "line": "+1",
-      "book": "Bovada",
-      "decimal_odds": "1.95",
-      "model_cover_probability": "65.9%",
-      "sportsbook_fair_probability": "49.0%",
-      "model_edge": "17.0%",
-      "modeled_ev": "+28.5%",
-      "ev_numeric": 0.2854012211077191,
-      "model_projection": "Atlanta Hawks by 4.5",
-      "minutes_before_tip": 78.4,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-04T22:51:33.997253+00:00"
-    },
     {
       "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
       "away_team": "San Antonio Spurs",
@@ -66,27 +48,45 @@
       "minutes_before_tip": 78.4,
       "game_time": "9:40 PM ET",
       "snapshot_time": "2026-12-05T01:21:35.636366+00:00"
-    },
-    {
-      "event_id": "9a5909940102f54ed4492ad19236373b",
-      "away_team": "Philadelphia 76ers",
-      "home_team": "Atlanta Hawks",
-      "side": "OVER",
-      "line": "225.5",
-      "book": "FanDuel",
-      "decimal_odds": "1.88",
-      "model_probability": "58.1%",
-      "sportsbook_fair_probability": "50.8%",
-      "model_edge": "7.3%",
-      "modeled_ev": "+9.3%",
-      "ev_numeric": 0.0926397388820888,
-      "model_projection": "229.7 points",
-      "minutes_before_tip": 78.4,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-04T22:51:38.101489+00:00"
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "9a5909940102f54ed4492ad19236373b",
+      "game_date": "2026-12-04",
+      "commence_time": "2026-12-05 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Philadelphia 76ers",
+      "home_team": "Atlanta Hawks",
+      "selection": "Atlanta Hawks",
+      "line": "+1",
+      "book": "Bovada",
+      "decimal_odds": "1.95",
+      "result": "WIN",
+      "pnl": "+0.95",
+      "home_pts": 107,
+      "away_pts": 98,
+      "minutes_before_tip": 78.4
+    },
+    {
+      "market": "Total",
+      "event_id": "9a5909940102f54ed4492ad19236373b",
+      "game_date": "2026-12-04",
+      "commence_time": "2026-12-05 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Philadelphia 76ers",
+      "home_team": "Atlanta Hawks",
+      "selection": "OVER",
+      "line": "225.5",
+      "book": "FanDuel",
+      "decimal_odds": "1.88",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 107,
+      "away_pts": 98,
+      "minutes_before_tip": 78.4
+    },
     {
       "market": "Spread",
       "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
@@ -1850,67 +1850,31 @@
       "home_pts": 129,
       "away_pts": 110,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "5773e80d52d3fba36b11be38ded62790",
-      "game_date": "2026-11-14",
-      "commence_time": "2026-11-15 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Chicago Bulls",
-      "home_team": "Minnesota Timberwolves",
-      "selection": "UNDER",
-      "line": "237.5",
-      "book": "BetMGM",
-      "decimal_odds": "1.91",
-      "result": "WIN",
-      "pnl": "+0.91",
-      "home_pts": 106,
-      "away_pts": 117,
-      "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "cb06267ae037a883ae6f71078d6e2aaa",
-      "game_date": "2026-11-14",
-      "commence_time": "2026-11-15 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Detroit Pistons",
-      "home_team": "Miami Heat",
-      "selection": "OVER",
-      "line": "227.5",
-      "book": "BetRivers",
-      "decimal_odds": "1.93",
-      "result": "WIN",
-      "pnl": "+0.93",
-      "home_pts": 137,
-      "away_pts": 117,
-      "minutes_before_tip": 78.4
     }
   ],
   "performance": {
-    "spread_record": "90-87-1",
-    "spread_roi": "-0.9%",
-    "totals_record": "85-89-0",
-    "totals_roi": "-5.7%",
+    "spread_record": "91-87-1",
+    "spread_roi": "-0.4%",
+    "totals_record": "85-90-0",
+    "totals_roi": "-6.2%",
     "periods": {
       "7": {
-        "spread_record": "11-7-0",
-        "spread_roi": "18.1%",
-        "totals_record": "11-9-0",
-        "totals_roi": "6.0%"
+        "spread_record": "12-7-0",
+        "spread_roi": "22.2%",
+        "totals_record": "11-10-0",
+        "totals_roi": "1.0%"
       },
       "30": {
-        "spread_record": "58-47-1",
-        "spread_roi": "7.5%",
-        "totals_record": "52-57-0",
-        "totals_roi": "-8.0%"
+        "spread_record": "59-47-1",
+        "spread_roi": "8.3%",
+        "totals_record": "52-58-0",
+        "totals_roi": "-8.8%"
       },
       "All": {
-        "spread_record": "90-87-1",
-        "spread_roi": "-0.9%",
-        "totals_record": "85-89-0",
-        "totals_roi": "-5.7%"
+        "spread_record": "91-87-1",
+        "spread_roi": "-0.4%",
+        "totals_record": "85-90-0",
+        "totals_roi": "-6.2%"
       }
     }
   },
@@ -1918,13 +1882,13 @@
     {
       "edge_range": "0-10%",
       "spread_record": "31-37-0",
-      "total_record": "28-29-0",
-      "combined_record": "59-66-0",
-      "combined_win_rate": "47.2%",
-      "combined_roi": "-8.9%",
+      "total_record": "28-30-0",
+      "combined_record": "59-67-0",
+      "combined_win_rate": "46.8%",
+      "combined_roi": "-9.6%",
       "spread_n": 68,
-      "total_n": 57,
-      "combined_n": 125
+      "total_n": 58,
+      "combined_n": 126
     },
     {
       "edge_range": "10-15%",
@@ -1939,14 +1903,14 @@
     },
     {
       "edge_range": "15-20%",
-      "spread_record": "15-20-0",
+      "spread_record": "16-20-0",
       "total_record": "13-16-0",
-      "combined_record": "28-36-0",
-      "combined_win_rate": "43.8%",
-      "combined_roi": "-14.9%",
-      "spread_n": 35,
+      "combined_record": "29-36-0",
+      "combined_win_rate": "44.6%",
+      "combined_roi": "-13.2%",
+      "spread_n": 36,
       "total_n": 29,
-      "combined_n": 64
+      "combined_n": 65
     },
     {
       "edge_range": "20%+",
