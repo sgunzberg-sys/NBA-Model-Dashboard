@@ -1,56 +1,54 @@
 {
-  "last_updated": "Dec 4, 2026 | 10:00 PM ET",
-  "last_updated_iso": "2026-12-04T22:00:09.085220-05:00",
+  "last_updated": "Dec 5, 2026 | 12:30 AM ET",
+  "last_updated_iso": "2026-12-05T00:30:10.503389-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-04",
     "game_count": 2,
-    "spread_signal_count": 1,
-    "total_signal_count": 1,
+    "spread_signal_count": 0,
+    "total_signal_count": 0,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
-  "spreads": [
+  "spreads": [],
+  "totals": [],
+  "history": [
     {
+      "market": "Spread",
       "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "game_date": "2026-12-04",
+      "commence_time": "2026-12-05 02:40:00+00:00",
+      "game_time": "9:40 PM ET",
       "away_team": "San Antonio Spurs",
       "home_team": "Dallas Mavericks",
-      "pick_team": "San Antonio Spurs",
+      "selection": "San Antonio Spurs",
       "line": "-8.5",
       "book": "MyBookie.ag",
       "decimal_odds": "1.91",
-      "model_cover_probability": "63.8%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "13.8%",
-      "modeled_ev": "+21.9%",
-      "ev_numeric": 0.2190514609681639,
-      "model_projection": "San Antonio Spurs by 12.8",
-      "minutes_before_tip": 78.5,
-      "game_time": "9:40 PM ET",
-      "snapshot_time": "2026-12-05T01:21:31.711352+00:00"
-    }
-  ],
-  "totals": [
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 122,
+      "away_pts": 129,
+      "minutes_before_tip": 78.5
+    },
     {
+      "market": "Total",
       "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "game_date": "2026-12-04",
+      "commence_time": "2026-12-05 02:40:00+00:00",
+      "game_time": "9:40 PM ET",
       "away_team": "San Antonio Spurs",
       "home_team": "Dallas Mavericks",
-      "side": "OVER",
+      "selection": "OVER",
       "line": "224.5",
       "book": "BetRivers",
       "decimal_odds": "1.93",
-      "model_probability": "67.3%",
-      "sportsbook_fair_probability": "49.3%",
-      "model_edge": "17.9%",
-      "modeled_ev": "+29.8%",
-      "ev_numeric": 0.2980844553243573,
-      "model_projection": "233.5 points",
-      "minutes_before_tip": 78.4,
-      "game_time": "9:40 PM ET",
-      "snapshot_time": "2026-12-05T01:21:35.636366+00:00"
-    }
-  ],
-  "history": [
+      "result": "WIN",
+      "pnl": "+0.93",
+      "home_pts": 122,
+      "away_pts": 129,
+      "minutes_before_tip": 78.4
+    },
     {
       "market": "Spread",
       "event_id": "9a5909940102f54ed4492ad19236373b",
@@ -1814,67 +1812,31 @@
       "home_pts": 106,
       "away_pts": 117,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Spread",
-      "event_id": "cb06267ae037a883ae6f71078d6e2aaa",
-      "game_date": "2026-11-14",
-      "commence_time": "2026-11-15 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Detroit Pistons",
-      "home_team": "Miami Heat",
-      "selection": "Detroit Pistons",
-      "line": "-4",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 137,
-      "away_pts": 117,
-      "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "a7cb6062530bd69eb6caee84a015abd0",
-      "game_date": "2026-11-14",
-      "commence_time": "2026-11-15 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Brooklyn Nets",
-      "home_team": "Memphis Grizzlies",
-      "selection": "OVER",
-      "line": "225",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.95",
-      "result": "WIN",
-      "pnl": "+0.95",
-      "home_pts": 129,
-      "away_pts": 110,
-      "minutes_before_tip": 78.4
     }
   ],
   "performance": {
-    "spread_record": "91-87-1",
-    "spread_roi": "-0.4%",
-    "totals_record": "85-90-0",
-    "totals_roi": "-6.2%",
+    "spread_record": "91-88-1",
+    "spread_roi": "-0.9%",
+    "totals_record": "86-90-0",
+    "totals_roi": "-5.6%",
     "periods": {
       "7": {
-        "spread_record": "12-7-0",
-        "spread_roi": "22.2%",
-        "totals_record": "11-10-0",
-        "totals_roi": "1.0%"
+        "spread_record": "12-8-0",
+        "spread_roi": "16.1%",
+        "totals_record": "12-10-0",
+        "totals_roi": "5.1%"
       },
       "30": {
-        "spread_record": "59-47-1",
-        "spread_roi": "8.3%",
-        "totals_record": "52-58-0",
-        "totals_roi": "-8.8%"
+        "spread_record": "58-47-1",
+        "spread_roi": "7.5%",
+        "totals_record": "52-57-0",
+        "totals_roi": "-8.0%"
       },
       "All": {
-        "spread_record": "91-87-1",
-        "spread_roi": "-0.4%",
-        "totals_record": "85-90-0",
-        "totals_roi": "-6.2%"
+        "spread_record": "91-88-1",
+        "spread_roi": "-0.9%",
+        "totals_record": "86-90-0",
+        "totals_roi": "-5.6%"
       }
     }
   },
@@ -1892,25 +1854,25 @@
     },
     {
       "edge_range": "10-15%",
-      "spread_record": "23-12-1",
+      "spread_record": "23-13-1",
       "total_record": "29-27-0",
-      "combined_record": "52-39-1",
-      "combined_win_rate": "57.1%",
-      "combined_roi": "+11.0%",
-      "spread_n": 36,
+      "combined_record": "52-40-1",
+      "combined_win_rate": "56.5%",
+      "combined_roi": "+9.8%",
+      "spread_n": 37,
       "total_n": 56,
-      "combined_n": 92
+      "combined_n": 93
     },
     {
       "edge_range": "15-20%",
       "spread_record": "16-20-0",
-      "total_record": "13-16-0",
-      "combined_record": "29-36-0",
-      "combined_win_rate": "44.6%",
-      "combined_roi": "-13.2%",
+      "total_record": "14-16-0",
+      "combined_record": "30-36-0",
+      "combined_win_rate": "45.5%",
+      "combined_roi": "-11.6%",
       "spread_n": 36,
-      "total_n": 29,
-      "combined_n": 65
+      "total_n": 30,
+      "combined_n": 66
     },
     {
       "edge_range": "20%+",
