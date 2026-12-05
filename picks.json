@@ -1,17 +1,55 @@
 {
-  "last_updated": "Dec 5, 2026 | 9:01 AM ET",
-  "last_updated_iso": "2026-12-05T09:01:35.847980-05:00",
+  "last_updated": "Dec 5, 2026 | 6:21 PM ET",
+  "last_updated_iso": "2026-12-05T18:21:47.721037-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-05",
     "game_count": 2,
-    "spread_signal_count": 0,
-    "total_signal_count": 0,
+    "spread_signal_count": 1,
+    "total_signal_count": 1,
     "next_snapshot": "6:25 PM ET",
     "next_snapshot_iso": "2026-12-05T18:25:00-05:00"
   },
-  "spreads": [],
-  "totals": [],
+  "spreads": [
+    {
+      "event_id": "660e53501179ad96e6e960f9b259529e",
+      "away_team": "Boston Celtics",
+      "home_team": "Detroit Pistons",
+      "pick_team": "Detroit Pistons",
+      "line": "+5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.99",
+      "model_cover_probability": "69.5%",
+      "sportsbook_fair_probability": "48.8%",
+      "model_edge": "20.7%",
+      "modeled_ev": "+38.3%",
+      "ev_numeric": 0.382932839075447,
+      "model_projection": "Detroit Pistons by 1.9",
+      "minutes_before_tip": 78.4,
+      "game_time": "7:40 PM ET",
+      "snapshot_time": "2026-12-05T23:21:35.519497+00:00"
+    }
+  ],
+  "totals": [
+    {
+      "event_id": "660e53501179ad96e6e960f9b259529e",
+      "away_team": "Boston Celtics",
+      "home_team": "Detroit Pistons",
+      "side": "OVER",
+      "line": "206",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.96",
+      "model_probability": "88.7%",
+      "sportsbook_fair_probability": "49.4%",
+      "model_edge": "39.3%",
+      "modeled_ev": "+73.8%",
+      "ev_numeric": 0.7380905752753977,
+      "model_projection": "228.8 points",
+      "minutes_before_tip": 78.3,
+      "game_time": "7:40 PM ET",
+      "snapshot_time": "2026-12-05T23:21:41.139660+00:00"
+    }
+  ],
   "history": [
     {
       "market": "Spread",
