@@ -1,16 +1,34 @@
 {
-  "last_updated": "Dec 6, 2026 | 3:51 PM ET",
-  "last_updated_iso": "2026-12-06T15:51:52.047698-05:00",
+  "last_updated": "Dec 6, 2026 | 4:51 PM ET",
+  "last_updated_iso": "2026-12-06T16:51:52.094645-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-06",
-    "game_count": 7,
-    "spread_signal_count": 2,
-    "total_signal_count": 2,
-    "next_snapshot": "3:55 PM ET",
-    "next_snapshot_iso": "2026-12-06T15:55:00-05:00"
+    "game_count": 6,
+    "spread_signal_count": 4,
+    "total_signal_count": 4,
+    "next_snapshot": "4:55 PM ET",
+    "next_snapshot_iso": "2026-12-06T16:55:00-05:00"
   },
   "spreads": [
+    {
+      "event_id": "882987ed4060bb57d0b0e2304d93d5fd",
+      "away_team": "Washington Wizards",
+      "home_team": "New York Knicks",
+      "pick_team": "New York Knicks",
+      "line": "-9.5",
+      "book": "BetMGM",
+      "decimal_odds": "1.98",
+      "model_cover_probability": "70.4%",
+      "sportsbook_fair_probability": "48.3%",
+      "model_edge": "22.1%",
+      "modeled_ev": "+39.3%",
+      "ev_numeric": 0.3932533798517225,
+      "model_projection": "New York Knicks by 16.8",
+      "minutes_before_tip": 78.4,
+      "game_time": "6:10 PM ET",
+      "snapshot_time": "2026-12-06T21:51:38.287491+00:00"
+    },
     {
       "event_id": "98ce6561f79a35dda6053e2004aa78fc",
       "away_team": "Milwaukee Bucks",
@@ -28,6 +46,24 @@
       "minutes_before_tip": 78.4,
       "game_time": "5:10 PM ET",
       "snapshot_time": "2026-12-06T20:51:36.159213+00:00"
+    },
+    {
+      "event_id": "a0f9e8fe2bf16915a30b5f5033b2a519",
+      "away_team": "Orlando Magic",
+      "home_team": "Cleveland Cavaliers",
+      "pick_team": "Cleveland Cavaliers",
+      "line": "-1",
+      "book": "LowVig.ag",
+      "decimal_odds": "2.02",
+      "model_cover_probability": "61.4%",
+      "sportsbook_fair_probability": "48.2%",
+      "model_edge": "13.2%",
+      "modeled_ev": "+24.0%",
+      "ev_numeric": 0.2399258613170519,
+      "model_projection": "Cleveland Cavaliers by 5.1",
+      "minutes_before_tip": 78.4,
+      "game_time": "6:10 PM ET",
+      "snapshot_time": "2026-12-06T21:51:38.287491+00:00"
     },
     {
       "event_id": "028e5ee425462599c489905e1781f155",
@@ -49,6 +85,42 @@
     }
   ],
   "totals": [
+    {
+      "event_id": "882987ed4060bb57d0b0e2304d93d5fd",
+      "away_team": "Washington Wizards",
+      "home_team": "New York Knicks",
+      "side": "OVER",
+      "line": "216",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "model_probability": "73.9%",
+      "sportsbook_fair_probability": "50.0%",
+      "model_edge": "23.9%",
+      "modeled_ev": "+42.6%",
+      "ev_numeric": 0.4264361485108119,
+      "model_projection": "228.4 points",
+      "minutes_before_tip": 78.2,
+      "game_time": "6:10 PM ET",
+      "snapshot_time": "2026-12-06T21:51:45.429282+00:00"
+    },
+    {
+      "event_id": "a0f9e8fe2bf16915a30b5f5033b2a519",
+      "away_team": "Orlando Magic",
+      "home_team": "Cleveland Cavaliers",
+      "side": "OVER",
+      "line": "221.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "model_probability": "70.4%",
+      "sportsbook_fair_probability": "50.0%",
+      "model_edge": "20.4%",
+      "modeled_ev": "+35.9%",
+      "ev_numeric": 0.3587168502651979,
+      "model_projection": "232.0 points",
+      "minutes_before_tip": 78.2,
+      "game_time": "6:10 PM ET",
+      "snapshot_time": "2026-12-06T21:51:45.429282+00:00"
+    },
     {
       "event_id": "028e5ee425462599c489905e1781f155",
       "away_team": "Phoenix Suns",
