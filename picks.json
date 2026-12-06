@@ -1,16 +1,34 @@
 {
-  "last_updated": "Dec 5, 2026 | 8:30 PM ET",
-  "last_updated_iso": "2026-12-05T20:30:08.832954-05:00",
+  "last_updated": "Dec 5, 2026 | 8:51 PM ET",
+  "last_updated_iso": "2026-12-05T20:51:37.533536-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-05",
     "game_count": 2,
-    "spread_signal_count": 1,
-    "total_signal_count": 1,
+    "spread_signal_count": 2,
+    "total_signal_count": 2,
     "next_snapshot": "8:55 PM ET",
     "next_snapshot_iso": "2026-12-05T20:55:00-05:00"
   },
   "spreads": [
+    {
+      "event_id": "c831f17ecf92e2899770e70dd077daad",
+      "away_team": "Memphis Grizzlies",
+      "home_team": "Portland Trail Blazers",
+      "pick_team": "Portland Trail Blazers",
+      "line": "-4",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.96",
+      "model_cover_probability": "82.6%",
+      "sportsbook_fair_probability": "49.6%",
+      "model_edge": "33.0%",
+      "modeled_ev": "+61.9%",
+      "ev_numeric": 0.6193720017444396,
+      "model_projection": "Portland Trail Blazers by 17.5",
+      "minutes_before_tip": 78.5,
+      "game_time": "10:10 PM ET",
+      "snapshot_time": "2026-12-06T01:51:30.957903+00:00"
+    },
     {
       "event_id": "660e53501179ad96e6e960f9b259529e",
       "away_team": "Boston Celtics",
@@ -48,6 +66,24 @@
       "minutes_before_tip": 78.3,
       "game_time": "7:40 PM ET",
       "snapshot_time": "2026-12-05T23:21:41.139660+00:00"
+    },
+    {
+      "event_id": "c831f17ecf92e2899770e70dd077daad",
+      "away_team": "Memphis Grizzlies",
+      "home_team": "Portland Trail Blazers",
+      "side": "OVER",
+      "line": "222.5",
+      "book": "BetRivers",
+      "decimal_odds": "1.93",
+      "model_probability": "66.6%",
+      "sportsbook_fair_probability": "49.2%",
+      "model_edge": "17.4%",
+      "modeled_ev": "+28.5%",
+      "ev_numeric": 0.2846980824153405,
+      "model_projection": "231.2 points",
+      "minutes_before_tip": 78.4,
+      "game_time": "10:10 PM ET",
+      "snapshot_time": "2026-12-06T01:51:34.192293+00:00"
     }
   ],
   "history": [
