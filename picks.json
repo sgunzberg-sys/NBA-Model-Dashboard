@@ -1,17 +1,55 @@
 {
-  "last_updated": "Dec 6, 2026 | 9:01 AM ET",
-  "last_updated_iso": "2026-12-06T09:01:31.025271-05:00",
+  "last_updated": "Dec 6, 2026 | 2:22 PM ET",
+  "last_updated_iso": "2026-12-06T14:22:00.298194-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-06",
     "game_count": 7,
-    "spread_signal_count": 0,
-    "total_signal_count": 0,
+    "spread_signal_count": 1,
+    "total_signal_count": 1,
     "next_snapshot": "2:25 PM ET",
     "next_snapshot_iso": "2026-12-06T14:25:00-05:00"
   },
-  "spreads": [],
-  "totals": [],
+  "spreads": [
+    {
+      "event_id": "028e5ee425462599c489905e1781f155",
+      "away_team": "Phoenix Suns",
+      "home_team": "Houston Rockets",
+      "pick_team": "Phoenix Suns",
+      "line": "+10",
+      "book": "MyBookie.ag",
+      "decimal_odds": "1.91",
+      "model_cover_probability": "62.5%",
+      "sportsbook_fair_probability": "50.0%",
+      "model_edge": "12.5%",
+      "modeled_ev": "+19.4%",
+      "ev_numeric": 0.1940623637156562,
+      "model_projection": "Houston Rockets by 6.3",
+      "minutes_before_tip": 78.3,
+      "game_time": "3:40 PM ET",
+      "snapshot_time": "2026-12-06T19:21:43.328751+00:00"
+    }
+  ],
+  "totals": [
+    {
+      "event_id": "028e5ee425462599c489905e1781f155",
+      "away_team": "Phoenix Suns",
+      "home_team": "Houston Rockets",
+      "side": "OVER",
+      "line": "220.5",
+      "book": "DraftKings",
+      "decimal_odds": "1.95",
+      "model_probability": "64.2%",
+      "sportsbook_fair_probability": "49.0%",
+      "model_edge": "15.2%",
+      "modeled_ev": "+25.2%",
+      "ev_numeric": 0.2518665850673195,
+      "model_projection": "227.8 points",
+      "minutes_before_tip": 78.1,
+      "game_time": "3:40 PM ET",
+      "snapshot_time": "2026-12-06T19:21:52.143467+00:00"
+    }
+  ],
   "history": [
     {
       "market": "Spread",
