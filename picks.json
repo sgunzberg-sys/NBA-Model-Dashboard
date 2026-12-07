@@ -1,34 +1,16 @@
 {
-  "last_updated": "Dec 6, 2026 | 9:30 PM ET",
-  "last_updated_iso": "2026-12-06T21:30:12.116906-05:00",
+  "last_updated": "Dec 6, 2026 | 10:00 PM ET",
+  "last_updated_iso": "2026-12-06T22:00:10.843806-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-06",
     "game_count": 5,
-    "spread_signal_count": 2,
-    "total_signal_count": 1,
+    "spread_signal_count": 1,
+    "total_signal_count": 0,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
   "spreads": [
-    {
-      "event_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
-      "away_team": "Los Angeles Clippers",
-      "home_team": "Minnesota Timberwolves",
-      "pick_team": "Los Angeles Clippers",
-      "line": "+6.5",
-      "book": "BetRivers",
-      "decimal_odds": "1.95",
-      "model_cover_probability": "63.6%",
-      "sportsbook_fair_probability": "48.7%",
-      "model_edge": "14.9%",
-      "modeled_ev": "+24.0%",
-      "ev_numeric": 0.2403292629742693,
-      "model_projection": "Minnesota Timberwolves by 2.3",
-      "minutes_before_tip": 78.3,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-06T22:51:41.288524+00:00"
-    },
     {
       "event_id": "c7bd9abc529347daa96b4268f0fa8c77",
       "away_team": "Sacramento Kings",
@@ -48,27 +30,26 @@
       "snapshot_time": "2026-12-07T00:51:38.625073+00:00"
     }
   ],
-  "totals": [
+  "totals": [],
+  "history": [
     {
+      "market": "Spread",
       "event_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
+      "game_date": "2026-12-06",
+      "commence_time": "2026-12-07 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
       "away_team": "LA Clippers",
       "home_team": "Minnesota Timberwolves",
-      "side": "OVER",
-      "line": "216.5",
-      "book": "FanDuel",
-      "decimal_odds": "1.91",
-      "model_probability": "75.8%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "25.8%",
-      "modeled_ev": "+44.8%",
-      "ev_numeric": 0.4475010199918401,
-      "model_projection": "229.9 points",
-      "minutes_before_tip": 78.1,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-06T22:51:52.646376+00:00"
-    }
-  ],
-  "history": [
+      "selection": "LA Clippers",
+      "line": "+6.5",
+      "book": "BetRivers",
+      "decimal_odds": "1.95",
+      "result": "WIN",
+      "pnl": "+0.95",
+      "home_pts": 105,
+      "away_pts": 104,
+      "minutes_before_tip": 78.3
+    },
     {
       "market": "Spread",
       "event_id": "4e4abcf8e47129e452d8e536f709a7bb",
@@ -86,6 +67,24 @@
       "home_pts": 113,
       "away_pts": 117,
       "minutes_before_tip": 78.3
+    },
+    {
+      "market": "Total",
+      "event_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
+      "game_date": "2026-12-06",
+      "commence_time": "2026-12-07 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "LA Clippers",
+      "home_team": "Minnesota Timberwolves",
+      "selection": "OVER",
+      "line": "216.5",
+      "book": "FanDuel",
+      "decimal_odds": "1.91",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 105,
+      "away_pts": 104,
+      "minutes_before_tip": 78.1
     },
     {
       "market": "Total",
@@ -1832,67 +1831,31 @@
       "home_pts": 116,
       "away_pts": 121,
       "minutes_before_tip": 73.4
-    },
-    {
-      "market": "Total",
-      "event_id": "b7e3f453045a3162b3c4940f4b50ff32",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Memphis Grizzlies",
-      "home_team": "Cleveland Cavaliers",
-      "selection": "UNDER",
-      "line": "238.5",
-      "book": "DraftKings",
-      "decimal_odds": "1.91",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 121,
-      "away_pts": 124,
-      "minutes_before_tip": 73.3
-    },
-    {
-      "market": "Total",
-      "event_id": "f9ae24215832bbc1703c9836d0c96751",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Houston Rockets",
-      "home_team": "Indiana Pacers",
-      "selection": "OVER",
-      "line": "225.5",
-      "book": "DraftKings",
-      "decimal_odds": "1.93",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 104,
-      "away_pts": 119,
-      "minutes_before_tip": 73.3
     }
   ],
   "performance": {
-    "spread_record": "91-95-1",
-    "spread_roi": "-4.6%",
-    "totals_record": "92-91-0",
-    "totals_roi": "-2.9%",
+    "spread_record": "92-95-1",
+    "spread_roi": "-4.1%",
+    "totals_record": "92-92-0",
+    "totals_roi": "-3.4%",
     "periods": {
       "7": {
-        "spread_record": "12-15-0",
-        "spread_roi": "-14.0%",
-        "totals_record": "18-11-0",
-        "totals_roi": "19.9%"
+        "spread_record": "13-15-0",
+        "spread_roi": "-10.1%",
+        "totals_record": "18-12-0",
+        "totals_roi": "15.9%"
       },
       "30": {
-        "spread_record": "53-50-1",
-        "spread_roi": "0.1%",
-        "totals_record": "55-54-0",
-        "totals_roi": "-2.6%"
+        "spread_record": "54-50-1",
+        "spread_roi": "1.0%",
+        "totals_record": "55-55-0",
+        "totals_roi": "-3.5%"
       },
       "All": {
-        "spread_record": "91-95-1",
-        "spread_roi": "-4.6%",
-        "totals_record": "92-91-0",
-        "totals_roi": "-2.9%"
+        "spread_record": "92-95-1",
+        "spread_roi": "-4.1%",
+        "totals_record": "92-92-0",
+        "totals_roi": "-3.4%"
       }
     }
   },
@@ -1910,14 +1873,14 @@
     },
     {
       "edge_range": "10-15%",
-      "spread_record": "23-15-1",
+      "spread_record": "24-15-1",
       "total_record": "30-27-0",
-      "combined_record": "53-42-1",
-      "combined_win_rate": "55.8%",
-      "combined_roi": "+8.4%",
-      "spread_n": 39,
+      "combined_record": "54-42-1",
+      "combined_win_rate": "56.2%",
+      "combined_roi": "+9.3%",
+      "spread_n": 40,
       "total_n": 57,
-      "combined_n": 96
+      "combined_n": 97
     },
     {
       "edge_range": "15-20%",
@@ -1933,13 +1896,13 @@
     {
       "edge_range": "20%+",
       "spread_record": "21-22-0",
-      "total_record": "18-17-0",
-      "combined_record": "39-39-0",
-      "combined_win_rate": "50.0%",
-      "combined_roi": "-2.7%",
+      "total_record": "18-18-0",
+      "combined_record": "39-40-0",
+      "combined_win_rate": "49.4%",
+      "combined_roi": "-4.0%",
       "spread_n": 43,
-      "total_n": 35,
-      "combined_n": 78
+      "total_n": 36,
+      "combined_n": 79
     }
   ]
 }
