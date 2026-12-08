@@ -1,34 +1,16 @@
 {
-  "last_updated": "Dec 7, 2026 | 8:30 PM ET",
-  "last_updated_iso": "2026-12-07T20:30:11.443732-05:00",
+  "last_updated": "Dec 7, 2026 | 10:00 PM ET",
+  "last_updated_iso": "2026-12-07T22:00:10.098571-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-07",
     "game_count": 4,
-    "spread_signal_count": 4,
-    "total_signal_count": 4,
+    "spread_signal_count": 3,
+    "total_signal_count": 3,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
   "spreads": [
-    {
-      "event_id": "940d19d7badf9ce2d7ed05d9a8554024",
-      "away_team": "Miami Heat",
-      "home_team": "Indiana Pacers",
-      "pick_team": "Miami Heat",
-      "line": "+4",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.94",
-      "model_cover_probability": "68.0%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "18.0%",
-      "modeled_ev": "+31.9%",
-      "ev_numeric": 0.319419973833406,
-      "model_projection": "Miami Heat by 1.8",
-      "minutes_before_tip": 78.3,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-07T22:51:39.074192+00:00"
-    },
     {
       "event_id": "47d21aa0e127c074ea66dd811163731b",
       "away_team": "Brooklyn Nets",
@@ -138,27 +120,45 @@
       "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
       "snapshot_time": "2026-12-07T23:51:36.985489+00:00"
-    },
-    {
-      "event_id": "940d19d7badf9ce2d7ed05d9a8554024",
-      "away_team": "Miami Heat",
-      "home_team": "Indiana Pacers",
-      "side": "UNDER",
-      "line": "235.5",
-      "book": "BetMGM",
-      "decimal_odds": "1.91",
-      "model_probability": "55.7%",
-      "sportsbook_fair_probability": "50.3%",
-      "model_edge": "5.5%",
-      "modeled_ev": "+6.4%",
-      "ev_numeric": 0.0640983272133821,
-      "model_projection": "233.4 points",
-      "minutes_before_tip": 78.3,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-07T22:51:43.169991+00:00"
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "940d19d7badf9ce2d7ed05d9a8554024",
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Miami Heat",
+      "home_team": "Indiana Pacers",
+      "selection": "Miami Heat",
+      "line": "+4",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.94",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 138,
+      "away_pts": 110,
+      "minutes_before_tip": 78.3
+    },
+    {
+      "market": "Total",
+      "event_id": "940d19d7badf9ce2d7ed05d9a8554024",
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Miami Heat",
+      "home_team": "Indiana Pacers",
+      "selection": "UNDER",
+      "line": "235.5",
+      "book": "BetMGM",
+      "decimal_odds": "1.91",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 138,
+      "away_pts": 110,
+      "minutes_before_tip": 78.3
+    },
     {
       "market": "Spread",
       "event_id": "c7bd9abc529347daa96b4268f0fa8c77",
@@ -1922,67 +1922,31 @@
       "home_pts": 99,
       "away_pts": 103,
       "minutes_before_tip": 78.1
-    },
-    {
-      "market": "Spread",
-      "event_id": "b7e3f453045a3162b3c4940f4b50ff32",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Memphis Grizzlies",
-      "home_team": "Cleveland Cavaliers",
-      "selection": "Cleveland Cavaliers",
-      "line": "-4.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 121,
-      "away_pts": 124,
-      "minutes_before_tip": 73.4
-    },
-    {
-      "market": "Spread",
-      "event_id": "b609888ea766ac28cd0e84f315d8f3d2",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Milwaukee Bucks",
-      "home_team": "Miami Heat",
-      "selection": "Milwaukee Bucks",
-      "line": "+12.5",
-      "book": "BetRivers",
-      "decimal_odds": "1.92",
-      "result": "WIN",
-      "pnl": "+0.92",
-      "home_pts": 137,
-      "away_pts": 130,
-      "minutes_before_tip": 73.4
     }
   ],
   "performance": {
-    "spread_record": "93-95-1",
-    "spread_roi": "-3.6%",
-    "totals_record": "92-92-0",
-    "totals_roi": "-3.4%",
+    "spread_record": "93-96-1",
+    "spread_roi": "-4.1%",
+    "totals_record": "92-93-0",
+    "totals_roi": "-4.0%",
     "periods": {
       "7": {
-        "spread_record": "14-15-0",
-        "spread_roi": "-6.7%",
-        "totals_record": "18-12-0",
-        "totals_roi": "15.9%"
+        "spread_record": "14-16-0",
+        "spread_roi": "-9.8%",
+        "totals_record": "18-13-0",
+        "totals_roi": "12.1%"
       },
       "30": {
-        "spread_record": "52-47-1",
-        "spread_roi": "2.1%",
-        "totals_record": "53-52-0",
-        "totals_roi": "-2.6%"
+        "spread_record": "52-48-1",
+        "spread_roi": "1.1%",
+        "totals_record": "53-53-0",
+        "totals_roi": "-3.5%"
       },
       "All": {
-        "spread_record": "93-95-1",
-        "spread_roi": "-3.6%",
-        "totals_record": "92-92-0",
-        "totals_roi": "-3.4%"
+        "spread_record": "93-96-1",
+        "spread_roi": "-4.1%",
+        "totals_record": "92-93-0",
+        "totals_roi": "-4.0%"
       }
     }
   },
@@ -1990,13 +1954,13 @@
     {
       "edge_range": "0-10%",
       "spread_record": "32-37-0",
-      "total_record": "29-30-0",
-      "combined_record": "61-67-0",
-      "combined_win_rate": "47.7%",
-      "combined_roi": "-8.1%",
+      "total_record": "29-31-0",
+      "combined_record": "61-68-0",
+      "combined_win_rate": "47.3%",
+      "combined_roi": "-8.8%",
       "spread_n": 69,
-      "total_n": 59,
-      "combined_n": 128
+      "total_n": 60,
+      "combined_n": 129
     },
     {
       "edge_range": "10-15%",
@@ -2011,14 +1975,14 @@
     },
     {
       "edge_range": "15-20%",
-      "spread_record": "16-21-0",
+      "spread_record": "16-22-0",
       "total_record": "15-17-0",
-      "combined_record": "31-38-0",
-      "combined_win_rate": "44.9%",
-      "combined_roi": "-12.6%",
-      "spread_n": 37,
+      "combined_record": "31-39-0",
+      "combined_win_rate": "44.3%",
+      "combined_roi": "-13.9%",
+      "spread_n": 38,
       "total_n": 32,
-      "combined_n": 69
+      "combined_n": 70
     },
     {
       "edge_range": "20%+",
