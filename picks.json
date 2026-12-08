@@ -1,55 +1,17 @@
 {
-  "last_updated": "Dec 7, 2026 | 10:30 PM ET",
-  "last_updated_iso": "2026-12-07T22:30:09.573202-05:00",
+  "last_updated": "Dec 7, 2026 | 11:00 PM ET",
+  "last_updated_iso": "2026-12-07T23:00:07.774339-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-07",
     "game_count": 4,
-    "spread_signal_count": 1,
-    "total_signal_count": 1,
+    "spread_signal_count": 0,
+    "total_signal_count": 0,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
-  "spreads": [
-    {
-      "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
-      "away_team": "Golden State Warriors",
-      "home_team": "New Orleans Pelicans",
-      "pick_team": "New Orleans Pelicans",
-      "line": "+2.5",
-      "book": "Bovada",
-      "decimal_odds": "1.95",
-      "model_cover_probability": "57.3%",
-      "sportsbook_fair_probability": "49.0%",
-      "model_edge": "8.3%",
-      "modeled_ev": "+11.7%",
-      "ev_numeric": 0.1170191888355866,
-      "model_projection": "New Orleans Pelicans by 0.0",
-      "minutes_before_tip": 78.5,
-      "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-07T23:51:32.828535+00:00"
-    }
-  ],
-  "totals": [
-    {
-      "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
-      "away_team": "Golden State Warriors",
-      "home_team": "New Orleans Pelicans",
-      "side": "UNDER",
-      "line": "234.5",
-      "book": "MyBookie.ag",
-      "decimal_odds": "1.91",
-      "model_probability": "57.5%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "7.5%",
-      "modeled_ev": "+9.8%",
-      "ev_numeric": 0.0983863729090167,
-      "model_projection": "231.7 points",
-      "minutes_before_tip": 78.4,
-      "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-07T23:51:36.985489+00:00"
-    }
-  ],
+  "spreads": [],
+  "totals": [],
   "history": [
     {
       "market": "Spread",
@@ -70,6 +32,24 @@
       "minutes_before_tip": 78.5
     },
     {
+      "market": "Spread",
+      "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08 01:10:00+00:00",
+      "game_time": "8:10 PM ET",
+      "away_team": "Golden State Warriors",
+      "home_team": "New Orleans Pelicans",
+      "selection": "New Orleans Pelicans",
+      "line": "+2.5",
+      "book": "Bovada",
+      "decimal_odds": "1.95",
+      "result": "WIN",
+      "pnl": "+0.95",
+      "home_pts": 119,
+      "away_pts": 120,
+      "minutes_before_tip": 78.5
+    },
+    {
       "market": "Total",
       "event_id": "47d21aa0e127c074ea66dd811163731b",
       "game_date": "2026-12-07",
@@ -85,6 +65,24 @@
       "pnl": "-1.00",
       "home_pts": 91,
       "away_pts": 118,
+      "minutes_before_tip": 78.4
+    },
+    {
+      "market": "Total",
+      "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08 01:10:00+00:00",
+      "game_time": "8:10 PM ET",
+      "away_team": "Golden State Warriors",
+      "home_team": "New Orleans Pelicans",
+      "selection": "UNDER",
+      "line": "234.5",
+      "book": "MyBookie.ag",
+      "decimal_odds": "1.91",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 119,
+      "away_pts": 120,
       "minutes_before_tip": 78.4
     },
     {
@@ -1814,81 +1812,45 @@
       "home_pts": 109,
       "away_pts": 122,
       "minutes_before_tip": 78.5
-    },
-    {
-      "market": "Total",
-      "event_id": "6c0ae9cd6ba4762ef0bcf66156d3525e",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Golden State Warriors",
-      "home_team": "Dallas Mavericks",
-      "selection": "OVER",
-      "line": "223",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 116,
-      "away_pts": 94,
-      "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "990b541d0ada46fce07ce8b502cf425c",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Detroit Pistons",
-      "home_team": "New Orleans Pelicans",
-      "selection": "OVER",
-      "line": "226",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "result": "WIN",
-      "pnl": "+0.93",
-      "home_pts": 109,
-      "away_pts": 122,
-      "minutes_before_tip": 78.4
     }
   ],
   "performance": {
-    "spread_record": "93-98-1",
-    "spread_roi": "-5.1%",
-    "totals_record": "93-94-0",
-    "totals_roi": "-3.9%",
+    "spread_record": "94-98-1",
+    "spread_roi": "-4.6%",
+    "totals_record": "93-95-0",
+    "totals_roi": "-4.4%",
     "periods": {
       "7": {
-        "spread_record": "14-18-0",
-        "spread_roi": "-15.4%",
-        "totals_record": "19-14-0",
-        "totals_roi": "11.2%"
+        "spread_record": "15-18-0",
+        "spread_roi": "-12.1%",
+        "totals_record": "19-15-0",
+        "totals_roi": "8.0%"
       },
       "30": {
-        "spread_record": "52-50-1",
-        "spread_roi": "-0.9%",
-        "totals_record": "54-54-0",
-        "totals_roi": "-3.5%"
+        "spread_record": "53-50-1",
+        "spread_roi": "0.0%",
+        "totals_record": "54-55-0",
+        "totals_roi": "-4.4%"
       },
       "All": {
-        "spread_record": "93-98-1",
-        "spread_roi": "-5.1%",
-        "totals_record": "93-94-0",
-        "totals_roi": "-3.9%"
+        "spread_record": "94-98-1",
+        "spread_roi": "-4.6%",
+        "totals_record": "93-95-0",
+        "totals_roi": "-4.4%"
       }
     }
   },
   "edge_performance": [
     {
       "edge_range": "0-10%",
-      "spread_record": "32-37-0",
-      "total_record": "29-31-0",
-      "combined_record": "61-68-0",
+      "spread_record": "33-37-0",
+      "total_record": "29-32-0",
+      "combined_record": "62-69-0",
       "combined_win_rate": "47.3%",
-      "combined_roi": "-8.8%",
-      "spread_n": 69,
-      "total_n": 60,
-      "combined_n": 129
+      "combined_roi": "-8.7%",
+      "spread_n": 70,
+      "total_n": 61,
+      "combined_n": 131
     },
     {
       "edge_range": "10-15%",
