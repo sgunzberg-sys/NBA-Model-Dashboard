@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 7, 2026 | 6:51 PM ET",
-  "last_updated_iso": "2026-12-07T18:51:40.590115-05:00",
+  "last_updated": "Dec 7, 2026 | 8:30 PM ET",
+  "last_updated_iso": "2026-12-07T20:30:11.443732-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-07",
     "game_count": 4,
     "spread_signal_count": 4,
     "total_signal_count": 4,
-    "next_snapshot": "6:55 PM ET",
-    "next_snapshot_iso": "2026-12-07T18:55:00-05:00"
+    "next_snapshot": "Target times passed",
+    "next_snapshot_iso": null
   },
   "spreads": [
     {
