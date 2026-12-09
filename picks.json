@@ -1,56 +1,54 @@
 {
-  "last_updated": "Dec 8, 2026 | 5:51 PM ET",
-  "last_updated_iso": "2026-12-08T17:51:41.239130-05:00",
+  "last_updated": "Dec 8, 2026 | 10:00 PM ET",
+  "last_updated_iso": "2026-12-08T22:00:11.619058-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-08",
     "game_count": 2,
-    "spread_signal_count": 1,
-    "total_signal_count": 1,
-    "next_snapshot": "5:55 PM ET",
-    "next_snapshot_iso": "2026-12-08T17:55:00-05:00"
+    "spread_signal_count": 0,
+    "total_signal_count": 0,
+    "next_snapshot": "Target times passed",
+    "next_snapshot_iso": null
   },
-  "spreads": [
+  "spreads": [],
+  "totals": [],
+  "history": [
     {
+      "market": "Spread",
       "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+      "game_date": "2026-12-08",
+      "commence_time": "2026-12-09 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
       "away_team": "Boston Celtics",
       "home_team": "Atlanta Hawks",
-      "pick_team": "Atlanta Hawks",
+      "selection": "Atlanta Hawks",
       "line": "+5",
       "book": "LowVig.ag",
       "decimal_odds": "1.99",
-      "model_cover_probability": "59.0%",
-      "sportsbook_fair_probability": "48.8%",
-      "model_edge": "10.2%",
-      "modeled_ev": "+17.5%",
-      "ev_numeric": 0.1746467509812472,
-      "model_projection": "Boston Celtics by 1.9",
-      "minutes_before_tip": 78.5,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-08T22:51:32.566359+00:00"
-    }
-  ],
-  "totals": [
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 97,
+      "away_pts": 111,
+      "minutes_before_tip": 78.5
+    },
     {
+      "market": "Total",
       "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+      "game_date": "2026-12-08",
+      "commence_time": "2026-12-09 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
       "away_team": "Boston Celtics",
       "home_team": "Atlanta Hawks",
-      "side": "OVER",
+      "selection": "OVER",
       "line": "217",
       "book": "LowVig.ag",
       "decimal_odds": "1.93",
-      "model_probability": "74.4%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "24.4%",
-      "modeled_ev": "+43.5%",
-      "ev_numeric": 0.4350979192166461,
-      "model_projection": "229.6 points",
-      "minutes_before_tip": 78.4,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-08T22:51:36.715423+00:00"
-    }
-  ],
-  "history": [
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 97,
+      "away_pts": 111,
+      "minutes_before_tip": 78.4
+    },
     {
       "market": "Spread",
       "event_id": "47d21aa0e127c074ea66dd811163731b",
@@ -1814,67 +1812,31 @@
       "home_pts": 112,
       "away_pts": 117,
       "minutes_before_tip": 78.5
-    },
-    {
-      "market": "Spread",
-      "event_id": "6c0ae9cd6ba4762ef0bcf66156d3525e",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Golden State Warriors",
-      "home_team": "Dallas Mavericks",
-      "selection": "Golden State Warriors",
-      "line": "+5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.94",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 116,
-      "away_pts": 94,
-      "minutes_before_tip": 78.5
-    },
-    {
-      "market": "Spread",
-      "event_id": "990b541d0ada46fce07ce8b502cf425c",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Detroit Pistons",
-      "home_team": "New Orleans Pelicans",
-      "selection": "Detroit Pistons",
-      "line": "-4.5",
-      "book": "FanDuel",
-      "decimal_odds": "1.95",
-      "result": "WIN",
-      "pnl": "+0.95",
-      "home_pts": 109,
-      "away_pts": 122,
-      "minutes_before_tip": 78.5
     }
   ],
   "performance": {
-    "spread_record": "94-98-1",
-    "spread_roi": "-4.6%",
-    "totals_record": "93-95-0",
-    "totals_roi": "-4.4%",
+    "spread_record": "94-99-1",
+    "spread_roi": "-5.1%",
+    "totals_record": "93-96-0",
+    "totals_roi": "-5.0%",
     "periods": {
       "7": {
-        "spread_record": "12-15-0",
-        "spread_roi": "-14.3%",
-        "totals_record": "14-12-0",
-        "totals_roi": "4.2%"
+        "spread_record": "12-16-0",
+        "spread_roi": "-17.4%",
+        "totals_record": "14-13-0",
+        "totals_roi": "0.4%"
       },
       "30": {
-        "spread_record": "49-48-1",
-        "spread_roi": "-1.8%",
-        "totals_record": "51-51-0",
-        "totals_roi": "-3.5%"
+        "spread_record": "49-49-1",
+        "spread_roi": "-2.8%",
+        "totals_record": "51-52-0",
+        "totals_roi": "-4.5%"
       },
       "All": {
-        "spread_record": "94-98-1",
-        "spread_roi": "-4.6%",
-        "totals_record": "93-95-0",
-        "totals_roi": "-4.4%"
+        "spread_record": "94-99-1",
+        "spread_roi": "-5.1%",
+        "totals_record": "93-96-0",
+        "totals_roi": "-5.0%"
       }
     }
   },
@@ -1892,14 +1854,14 @@
     },
     {
       "edge_range": "10-15%",
-      "spread_record": "24-17-1",
+      "spread_record": "24-18-1",
       "total_record": "30-28-0",
-      "combined_record": "54-45-1",
-      "combined_win_rate": "54.5%",
-      "combined_roi": "+6.1%",
-      "spread_n": 42,
+      "combined_record": "54-46-1",
+      "combined_win_rate": "54.0%",
+      "combined_roi": "+5.0%",
+      "spread_n": 43,
       "total_n": 58,
-      "combined_n": 100
+      "combined_n": 101
     },
     {
       "edge_range": "15-20%",
@@ -1915,13 +1877,13 @@
     {
       "edge_range": "20%+",
       "spread_record": "21-22-0",
-      "total_record": "19-18-0",
-      "combined_record": "40-40-0",
-      "combined_win_rate": "50.0%",
-      "combined_roi": "-2.7%",
+      "total_record": "19-19-0",
+      "combined_record": "40-41-0",
+      "combined_win_rate": "49.4%",
+      "combined_roi": "-3.9%",
       "spread_n": 43,
-      "total_n": 37,
-      "combined_n": 80
+      "total_n": 38,
+      "combined_n": 81
     }
   ]
 }
