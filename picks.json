@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 10, 2026 | 6:51 PM ET",
-  "last_updated_iso": "2026-12-10T18:51:40.827005-05:00",
+  "last_updated": "Dec 10, 2026 | 7:51 PM ET",
+  "last_updated_iso": "2026-12-10T19:51:42.281984-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-10",
     "game_count": 13,
-    "spread_signal_count": 7,
-    "total_signal_count": 6,
-    "next_snapshot": "6:55 PM ET",
-    "next_snapshot_iso": "2026-12-10T18:55:00-05:00"
+    "spread_signal_count": 8,
+    "total_signal_count": 7,
+    "next_snapshot": "7:55 PM ET",
+    "next_snapshot_iso": "2026-12-10T19:55:00-05:00"
   },
   "spreads": [
     {
@@ -100,6 +100,24 @@
       "minutes_before_tip": 78.4,
       "game_time": "7:40 PM ET",
       "snapshot_time": "2026-12-10T23:21:33.540304+00:00"
+    },
+    {
+      "event_id": "88c22bc043ecfdd25c812ef826078964",
+      "away_team": "Oklahoma City Thunder",
+      "home_team": "Phoenix Suns",
+      "pick_team": "Oklahoma City Thunder",
+      "line": "-3.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "model_cover_probability": "58.1%",
+      "sportsbook_fair_probability": "50.4%",
+      "model_edge": "7.7%",
+      "modeled_ev": "+12.1%",
+      "ev_numeric": 0.1207130396860008,
+      "model_projection": "Oklahoma City Thunder by 5.9",
+      "minutes_before_tip": 78.5,
+      "game_time": "9:10 PM ET",
+      "snapshot_time": "2026-12-11T00:51:32.972171+00:00"
     },
     {
       "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
@@ -210,6 +228,24 @@
       "minutes_before_tip": 78.4,
       "game_time": "8:10 PM ET",
       "snapshot_time": "2026-12-10T23:51:36.863943+00:00"
+    },
+    {
+      "event_id": "88c22bc043ecfdd25c812ef826078964",
+      "away_team": "Oklahoma City Thunder",
+      "home_team": "Phoenix Suns",
+      "side": "OVER",
+      "line": "222.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "model_probability": "59.9%",
+      "sportsbook_fair_probability": "50.0%",
+      "model_edge": "9.9%",
+      "modeled_ev": "+15.6%",
+      "ev_numeric": 0.1555589555283558,
+      "model_projection": "227.6 points",
+      "minutes_before_tip": 78.4,
+      "game_time": "9:10 PM ET",
+      "snapshot_time": "2026-12-11T00:51:37.278821+00:00"
     },
     {
       "event_id": "b7805ab7469f9b223ebcc6617187b894",
