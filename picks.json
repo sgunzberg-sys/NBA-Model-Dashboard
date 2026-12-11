@@ -1,12 +1,12 @@
 {
-  "last_updated": "Dec 10, 2026 | 11:00 PM ET",
-  "last_updated_iso": "2026-12-10T23:00:10.604812-05:00",
+  "last_updated": "Dec 11, 2026 | 12:00 AM ET",
+  "last_updated_iso": "2026-12-11T00:00:09.628124-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-10",
     "game_count": 11,
-    "spread_signal_count": 5,
-    "total_signal_count": 5,
+    "spread_signal_count": 4,
+    "total_signal_count": 4,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
@@ -82,24 +82,6 @@
       "minutes_before_tip": 78.5,
       "game_time": "10:10 PM ET",
       "snapshot_time": "2026-12-11T01:51:32.952685+00:00"
-    },
-    {
-      "event_id": "88c22bc043ecfdd25c812ef826078964",
-      "away_team": "Oklahoma City Thunder",
-      "home_team": "Phoenix Suns",
-      "pick_team": "Oklahoma City Thunder",
-      "line": "-3.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "model_cover_probability": "58.1%",
-      "sportsbook_fair_probability": "50.4%",
-      "model_edge": "7.7%",
-      "modeled_ev": "+12.1%",
-      "ev_numeric": 0.1207130396860008,
-      "model_projection": "Oklahoma City Thunder by 5.9",
-      "minutes_before_tip": 78.5,
-      "game_time": "9:10 PM ET",
-      "snapshot_time": "2026-12-11T00:51:32.972171+00:00"
     }
   ],
   "totals": [
@@ -158,24 +140,6 @@
       "snapshot_time": "2026-12-11T01:51:37.238261+00:00"
     },
     {
-      "event_id": "88c22bc043ecfdd25c812ef826078964",
-      "away_team": "Oklahoma City Thunder",
-      "home_team": "Phoenix Suns",
-      "side": "OVER",
-      "line": "222.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "model_probability": "59.9%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "9.9%",
-      "modeled_ev": "+15.6%",
-      "ev_numeric": 0.1555589555283558,
-      "model_projection": "227.6 points",
-      "minutes_before_tip": 78.4,
-      "game_time": "9:10 PM ET",
-      "snapshot_time": "2026-12-11T00:51:37.278821+00:00"
-    },
-    {
       "event_id": "082229b34046755cce9df8b6652744d5",
       "away_team": "Denver Nuggets",
       "home_team": "Golden State Warriors",
@@ -195,6 +159,42 @@
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "88c22bc043ecfdd25c812ef826078964",
+      "game_date": "2026-12-10",
+      "commence_time": "2026-12-11 02:10:00+00:00",
+      "game_time": "9:10 PM ET",
+      "away_team": "Oklahoma City Thunder",
+      "home_team": "Phoenix Suns",
+      "selection": "Oklahoma City Thunder",
+      "line": "-3.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "result": "WIN",
+      "pnl": "+0.93",
+      "home_pts": 104,
+      "away_pts": 123,
+      "minutes_before_tip": 78.5
+    },
+    {
+      "market": "Total",
+      "event_id": "88c22bc043ecfdd25c812ef826078964",
+      "game_date": "2026-12-10",
+      "commence_time": "2026-12-11 02:10:00+00:00",
+      "game_time": "9:10 PM ET",
+      "away_team": "Oklahoma City Thunder",
+      "home_team": "Phoenix Suns",
+      "selection": "OVER",
+      "line": "222.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "result": "WIN",
+      "pnl": "+0.93",
+      "home_pts": 104,
+      "away_pts": 123,
+      "minutes_before_tip": 78.4
+    },
     {
       "market": "Spread",
       "event_id": "947a00c94af0d88d060932f54c5feddc",
@@ -1958,81 +1958,45 @@
       "home_pts": 102,
       "away_pts": 105,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Spread",
-      "event_id": "f8ad540db00e4a4a360d67dfcb7a53b8",
-      "game_date": "2026-11-20",
-      "commence_time": "2026-11-21 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Charlotte Hornets",
-      "home_team": "Atlanta Hawks",
-      "selection": "Charlotte Hornets",
-      "line": "+7.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.94",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 111,
-      "away_pts": 97,
-      "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "f8ad540db00e4a4a360d67dfcb7a53b8",
-      "game_date": "2026-11-20",
-      "commence_time": "2026-11-21 00:10:00+00:00",
-      "game_time": "7:10 PM ET",
-      "away_team": "Charlotte Hornets",
-      "home_team": "Atlanta Hawks",
-      "selection": "OVER",
-      "line": "219",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.93",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 111,
-      "away_pts": 97,
-      "minutes_before_tip": 78.3
     }
   ],
   "performance": {
-    "spread_record": "97-103-1",
-    "spread_roi": "-5.5%",
-    "totals_record": "95-100-0",
-    "totals_roi": "-5.9%",
+    "spread_record": "98-103-1",
+    "spread_roi": "-5.0%",
+    "totals_record": "96-100-0",
+    "totals_roi": "-5.4%",
     "periods": {
       "7": {
-        "spread_record": "7-16-0",
-        "spread_roi": "-40.9%",
-        "totals_record": "10-11-0",
-        "totals_roi": "-7.8%"
+        "spread_record": "7-15-0",
+        "spread_roi": "-38.3%",
+        "totals_record": "10-10-0",
+        "totals_roi": "-3.1%"
       },
       "30": {
-        "spread_record": "47-46-1",
-        "spread_roi": "-1.7%",
-        "totals_record": "48-47-0",
-        "totals_roi": "-2.4%"
+        "spread_record": "41-44-0",
+        "spread_roi": "-6.3%",
+        "totals_record": "43-43-0",
+        "totals_roi": "-3.4%"
       },
       "All": {
-        "spread_record": "97-103-1",
-        "spread_roi": "-5.5%",
-        "totals_record": "95-100-0",
-        "totals_roi": "-5.9%"
+        "spread_record": "98-103-1",
+        "spread_roi": "-5.0%",
+        "totals_record": "96-100-0",
+        "totals_roi": "-5.4%"
       }
     }
   },
   "edge_performance": [
     {
       "edge_range": "0-10%",
-      "spread_record": "35-37-0",
-      "total_record": "30-33-0",
-      "combined_record": "65-70-0",
-      "combined_win_rate": "48.1%",
-      "combined_roi": "-7.1%",
-      "spread_n": 72,
-      "total_n": 63,
-      "combined_n": 135
+      "spread_record": "36-37-0",
+      "total_record": "31-33-0",
+      "combined_record": "67-70-0",
+      "combined_win_rate": "48.9%",
+      "combined_roi": "-5.6%",
+      "spread_n": 73,
+      "total_n": 64,
+      "combined_n": 137
     },
     {
       "edge_range": "10-15%",
