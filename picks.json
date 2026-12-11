@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 10, 2026 | 9:21 PM ET",
-  "last_updated_iso": "2026-12-10T21:21:41.300173-05:00",
+  "last_updated": "Dec 10, 2026 | 9:30 PM ET",
+  "last_updated_iso": "2026-12-10T21:30:10.222691-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-10",
     "game_count": 11,
-    "spread_signal_count": 12,
-    "total_signal_count": 11,
-    "next_snapshot": "9:25 PM ET",
-    "next_snapshot_iso": "2026-12-10T21:25:00-05:00"
+    "spread_signal_count": 11,
+    "total_signal_count": 10,
+    "next_snapshot": "Target times passed",
+    "next_snapshot_iso": null
   },
   "spreads": [
     {
@@ -28,24 +28,6 @@
       "minutes_before_tip": 78.5,
       "game_time": "8:10 PM ET",
       "snapshot_time": "2026-12-10T23:51:32.585800+00:00"
-    },
-    {
-      "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
-      "away_team": "Detroit Pistons",
-      "home_team": "Philadelphia 76ers",
-      "pick_team": "Detroit Pistons",
-      "line": "+4.5",
-      "book": "BetMGM",
-      "decimal_odds": "1.95",
-      "model_cover_probability": "75.2%",
-      "sportsbook_fair_probability": "50.0%",
-      "model_edge": "25.2%",
-      "modeled_ev": "+46.6%",
-      "ev_numeric": 0.4656890536415176,
-      "model_projection": "Detroit Pistons by 4.7",
-      "minutes_before_tip": 78.5,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-10T22:51:32.587023+00:00"
     },
     {
       "event_id": "478c873076947541deaa246014de6935",
@@ -248,24 +230,6 @@
       "snapshot_time": "2026-12-10T22:51:36.740167+00:00"
     },
     {
-      "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
-      "away_team": "Detroit Pistons",
-      "home_team": "Philadelphia 76ers",
-      "side": "OVER",
-      "line": "214.5",
-      "book": "BetMGM",
-      "decimal_odds": "1.95",
-      "model_probability": "77.3%",
-      "sportsbook_fair_probability": "49.2%",
-      "model_edge": "28.1%",
-      "modeled_ev": "+50.8%",
-      "ev_numeric": 0.5080477356181149,
-      "model_projection": "228.9 points",
-      "minutes_before_tip": 78.4,
-      "game_time": "7:10 PM ET",
-      "snapshot_time": "2026-12-10T22:51:36.740167+00:00"
-    },
-    {
       "event_id": "ab300cf206757206cdec046fb0c4c002",
       "away_team": "Minnesota Timberwolves",
       "home_team": "Sacramento Kings",
@@ -429,6 +393,42 @@
     }
   ],
   "history": [
+    {
+      "market": "Spread",
+      "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
+      "game_date": "2026-12-10",
+      "commence_time": "2026-12-11 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Detroit Pistons",
+      "home_team": "Philadelphia 76ers",
+      "selection": "Detroit Pistons",
+      "line": "+4.5",
+      "book": "BetMGM",
+      "decimal_odds": "1.95",
+      "result": "WIN",
+      "pnl": "+0.95",
+      "home_pts": 93,
+      "away_pts": 110,
+      "minutes_before_tip": 78.5
+    },
+    {
+      "market": "Total",
+      "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
+      "game_date": "2026-12-10",
+      "commence_time": "2026-12-11 00:10:00+00:00",
+      "game_time": "7:10 PM ET",
+      "away_team": "Detroit Pistons",
+      "home_team": "Philadelphia 76ers",
+      "selection": "OVER",
+      "line": "214.5",
+      "book": "BetMGM",
+      "decimal_odds": "1.95",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 93,
+      "away_pts": 110,
+      "minutes_before_tip": 78.4
+    },
     {
       "market": "Spread",
       "event_id": "d227a4aed470de9d15141e0e5fd3191e",
@@ -2192,67 +2192,31 @@
       "home_pts": 105,
       "away_pts": 101,
       "minutes_before_tip": 78.4
-    },
-    {
-      "market": "Total",
-      "event_id": "ffeefa47d95e7ee9505d1955c62e3ae4",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 02:10:00+00:00",
-      "game_time": "9:10 PM ET",
-      "away_team": "Boston Celtics",
-      "home_team": "Denver Nuggets",
-      "selection": "OVER",
-      "line": "220.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.98",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 105,
-      "away_pts": 101,
-      "minutes_before_tip": 78.3
-    },
-    {
-      "market": "Spread",
-      "event_id": "e0d8f7b450122679865f9a80b048908b",
-      "game_date": "2026-11-18",
-      "commence_time": "2026-11-19 01:10:00+00:00",
-      "game_time": "8:10 PM ET",
-      "away_team": "Atlanta Hawks",
-      "home_team": "Oklahoma City Thunder",
-      "selection": "Oklahoma City Thunder",
-      "line": "-6",
-      "book": "MyBookie.ag",
-      "decimal_odds": "1.91",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 112,
-      "away_pts": 117,
-      "minutes_before_tip": 78.5
     }
   ],
   "performance": {
-    "spread_record": "94-99-1",
-    "spread_roi": "-5.1%",
-    "totals_record": "93-96-0",
-    "totals_roi": "-5.0%",
+    "spread_record": "95-99-1",
+    "spread_roi": "-4.6%",
+    "totals_record": "93-97-0",
+    "totals_roi": "-5.5%",
     "periods": {
       "7": {
-        "spread_record": "4-12-0",
-        "spread_roi": "-51.5%",
-        "totals_record": "8-7-0",
-        "totals_roi": "3.4%"
+        "spread_record": "5-12-0",
+        "spread_roi": "-42.9%",
+        "totals_record": "8-8-0",
+        "totals_roi": "-3.1%"
       },
       "30": {
-        "spread_record": "44-42-1",
-        "spread_roi": "-0.5%",
-        "totals_record": "46-43-0",
-        "totals_roi": "-0.1%"
+        "spread_record": "45-42-1",
+        "spread_roi": "0.5%",
+        "totals_record": "46-44-0",
+        "totals_roi": "-1.2%"
       },
       "All": {
-        "spread_record": "94-99-1",
-        "spread_roi": "-5.1%",
-        "totals_record": "93-96-0",
-        "totals_roi": "-5.0%"
+        "spread_record": "95-99-1",
+        "spread_roi": "-4.6%",
+        "totals_record": "93-97-0",
+        "totals_roi": "-5.5%"
       }
     }
   },
@@ -2292,14 +2256,14 @@
     },
     {
       "edge_range": "20%+",
-      "spread_record": "21-22-0",
-      "total_record": "19-19-0",
-      "combined_record": "40-41-0",
+      "spread_record": "22-22-0",
+      "total_record": "19-20-0",
+      "combined_record": "41-42-0",
       "combined_win_rate": "49.4%",
       "combined_roi": "-3.9%",
-      "spread_n": 43,
-      "total_n": 38,
-      "combined_n": 81
+      "spread_n": 44,
+      "total_n": 39,
+      "combined_n": 83
     }
   ]
 }
