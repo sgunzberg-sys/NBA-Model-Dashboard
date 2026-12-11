@@ -1,10 +1,10 @@
 {
-  "last_updated": "Dec 10, 2026 | 9:00 PM ET",
-  "last_updated_iso": "2026-12-10T21:00:10.175668-05:00",
+  "last_updated": "Dec 10, 2026 | 9:21 PM ET",
+  "last_updated_iso": "2026-12-10T21:21:41.300173-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2026-12-10",
-    "game_count": 13,
+    "game_count": 11,
     "spread_signal_count": 12,
     "total_signal_count": 11,
     "next_snapshot": "9:25 PM ET",
@@ -97,9 +97,9 @@
       "modeled_ev": "+32.6%",
       "ev_numeric": 0.3261840383776712,
       "model_projection": "Houston Rockets by 2.9",
-      "minutes_before_tip": 108.5,
+      "minutes_before_tip": 78.5,
       "game_time": "10:40 PM ET",
-      "snapshot_time": "2026-12-11T01:51:32.952685+00:00"
+      "snapshot_time": "2026-12-11T02:21:32.813908+00:00"
     },
     {
       "event_id": "082229b34046755cce9df8b6652744d5",
@@ -315,9 +315,9 @@
       "modeled_ev": "+27.8%",
       "ev_numeric": 0.2783986128110974,
       "model_projection": "228.5 points",
-      "minutes_before_tip": 108.4,
+      "minutes_before_tip": 78.4,
       "game_time": "10:40 PM ET",
-      "snapshot_time": "2026-12-11T01:51:37.238261+00:00"
+      "snapshot_time": "2026-12-11T02:21:37.187540+00:00"
     },
     {
       "event_id": "478c873076947541deaa246014de6935",
