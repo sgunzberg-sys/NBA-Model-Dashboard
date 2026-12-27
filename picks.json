@@ -1,55 +1,17 @@
 {
-  "last_updated": "Dec 11, 2026 | 8:30 PM ET",
-  "last_updated_iso": "2026-12-11T20:30:16.235200-05:00",
+  "last_updated": "Dec 27, 2026 | 12:32 PM ET",
+  "last_updated_iso": "2026-12-27T12:32:39.605481-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
-    "slate_date": "2026-12-11",
-    "game_count": 1,
-    "spread_signal_count": 1,
-    "total_signal_count": 1,
+    "slate_date": "2026-12-27",
+    "game_count": 0,
+    "spread_signal_count": 0,
+    "total_signal_count": 0,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
-  "spreads": [
-    {
-      "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
-      "away_team": "San Antonio Spurs",
-      "home_team": "Boston Celtics",
-      "pick_team": "Boston Celtics",
-      "line": "+2",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.97",
-      "model_cover_probability": "56.0%",
-      "sportsbook_fair_probability": "49.4%",
-      "model_edge": "6.6%",
-      "modeled_ev": "+10.3%",
-      "ev_numeric": 0.1027017008286088,
-      "model_projection": "Boston Celtics by 0.1",
-      "minutes_before_tip": 78.4,
-      "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-11T23:51:38.091362+00:00"
-    }
-  ],
-  "totals": [
-    {
-      "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
-      "away_team": "San Antonio Spurs",
-      "home_team": "Boston Celtics",
-      "side": "OVER",
-      "line": "213.5",
-      "book": "BetMGM",
-      "decimal_odds": "1.93",
-      "model_probability": "80.2%",
-      "sportsbook_fair_probability": "49.7%",
-      "model_edge": "30.4%",
-      "modeled_ev": "+54.7%",
-      "ev_numeric": 0.5469135046919624,
-      "model_projection": "229.6 points",
-      "minutes_before_tip": 78.2,
-      "game_time": "8:10 PM ET",
-      "snapshot_time": "2026-12-11T23:51:45.670277+00:00"
-    }
-  ],
+  "spreads": [],
+  "totals": [],
   "history": [
     {
       "market": "Spread",
@@ -1853,28 +1815,28 @@
     }
   ],
   "performance": {
-    "spread_record": "99-106-1",
-    "spread_roi": "-5.9%",
-    "totals_record": "98-102-0",
-    "totals_roi": "-5.3%",
+    "spread_record": "100-106-1",
+    "spread_roi": "-5.4%",
+    "totals_record": "99-102-0",
+    "totals_roi": "-4.9%",
     "periods": {
       "7": {
-        "spread_record": "8-18-0",
-        "spread_roi": "-40.3%",
-        "totals_record": "12-12-0",
-        "totals_roi": "-3.2%"
+        "spread_record": "?",
+        "spread_roi": "?",
+        "totals_record": "?",
+        "totals_roi": "?"
       },
       "30": {
-        "spread_record": "42-47-0",
-        "spread_roi": "-8.3%",
-        "totals_record": "45-45-0",
-        "totals_roi": "-3.4%"
+        "spread_record": "20-26-0",
+        "spread_roi": "-15.8%",
+        "totals_record": "24-22-0",
+        "totals_roi": "0.8%"
       },
       "All": {
-        "spread_record": "99-106-1",
-        "spread_roi": "-5.9%",
-        "totals_record": "98-102-0",
-        "totals_roi": "-5.3%"
+        "spread_record": "100-106-1",
+        "spread_roi": "-5.4%",
+        "totals_record": "99-102-0",
+        "totals_roi": "-4.9%"
       }
     }
   },
@@ -1882,24 +1844,24 @@
     {
       "edge_range": "0-10%",
       "spread_record": "37-37-0",
-      "total_record": "31-34-0",
-      "combined_record": "68-71-0",
-      "combined_win_rate": "48.9%",
-      "combined_roi": "-5.6%",
+      "total_record": "32-34-0",
+      "combined_record": "69-71-0",
+      "combined_win_rate": "49.3%",
+      "combined_roi": "-4.9%",
       "spread_n": 74,
-      "total_n": 65,
-      "combined_n": 139
+      "total_n": 66,
+      "combined_n": 140
     },
     {
       "edge_range": "10-15%",
-      "spread_record": "24-20-1",
+      "spread_record": "25-20-1",
       "total_record": "30-29-0",
-      "combined_record": "54-49-1",
-      "combined_win_rate": "52.4%",
-      "combined_roi": "+2.0%",
-      "spread_n": 45,
+      "combined_record": "55-49-1",
+      "combined_win_rate": "52.9%",
+      "combined_roi": "+2.8%",
+      "spread_n": 46,
       "total_n": 59,
-      "combined_n": 104
+      "combined_n": 105
     },
     {
       "edge_range": "15-20%",
