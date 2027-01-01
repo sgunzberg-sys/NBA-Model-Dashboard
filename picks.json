@@ -1,17 +1,55 @@
 {
-  "last_updated": "Jan 1, 2027 | 9:01 AM ET",
-  "last_updated_iso": "2027-01-01T09:01:30.859663-05:00",
+  "last_updated": "Jan 1, 2027 | 3:51 PM ET",
+  "last_updated_iso": "2027-01-01T15:51:42.137887-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2027-01-01",
     "game_count": 6,
-    "spread_signal_count": 0,
-    "total_signal_count": 0,
+    "spread_signal_count": 1,
+    "total_signal_count": 1,
     "next_snapshot": "3:55 PM ET",
     "next_snapshot_iso": "2027-01-01T15:55:00-05:00"
   },
-  "spreads": [],
-  "totals": [],
+  "spreads": [
+    {
+      "event_id": "6aaf2faa33b42f9639075b084d480ddb",
+      "away_team": "San Antonio Spurs",
+      "home_team": "Washington Wizards",
+      "pick_team": "San Antonio Spurs",
+      "line": "-11.5",
+      "book": "BetRivers",
+      "decimal_odds": "1.91",
+      "model_cover_probability": "71.1%",
+      "sportsbook_fair_probability": "49.7%",
+      "model_edge": "21.3%",
+      "modeled_ev": "+35.7%",
+      "ev_numeric": 0.3573244657653728,
+      "model_projection": "San Antonio Spurs by 18.7",
+      "minutes_before_tip": 78.5,
+      "game_time": "5:10 PM ET",
+      "snapshot_time": "2027-01-01T20:51:32.846543+00:00"
+    }
+  ],
+  "totals": [
+    {
+      "event_id": "6aaf2faa33b42f9639075b084d480ddb",
+      "away_team": "San Antonio Spurs",
+      "home_team": "Washington Wizards",
+      "side": "OVER",
+      "line": "217",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.97",
+      "model_probability": "79.8%",
+      "sportsbook_fair_probability": "49.0%",
+      "model_edge": "30.9%",
+      "modeled_ev": "+57.3%",
+      "ev_numeric": 0.5725438596491229,
+      "model_projection": "232.9 points",
+      "minutes_before_tip": 78.4,
+      "game_time": "5:10 PM ET",
+      "snapshot_time": "2027-01-01T20:51:37.245586+00:00"
+    }
+  ],
   "history": [
     {
       "market": "Spread",
