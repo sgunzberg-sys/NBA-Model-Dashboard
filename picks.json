@@ -1,14 +1,14 @@
 {
-  "last_updated": "Dec 31, 2026 | 11:30 PM ET",
-  "last_updated_iso": "2026-12-31T23:30:11.388406-05:00",
+  "last_updated": "Jan 1, 2027 | 9:01 AM ET",
+  "last_updated_iso": "2027-01-01T09:01:30.859663-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
-    "slate_date": "2026-12-31",
-    "game_count": 1,
+    "slate_date": "2027-01-01",
+    "game_count": 6,
     "spread_signal_count": 0,
     "total_signal_count": 0,
-    "next_snapshot": "Target times passed",
-    "next_snapshot_iso": null
+    "next_snapshot": "3:55 PM ET",
+    "next_snapshot_iso": "2027-01-01T15:55:00-05:00"
   },
   "spreads": [],
   "totals": [],
@@ -1827,10 +1827,10 @@
         "totals_roi": "-3.8%"
       },
       "30": {
-        "spread_record": "20-26-0",
-        "spread_roi": "-15.8%",
-        "totals_record": "22-22-0",
-        "totals_roi": "-3.3%"
+        "spread_record": "13-24-0",
+        "spread_roi": "-31.8%",
+        "totals_record": "19-16-0",
+        "totals_roi": "5.0%"
       },
       "All": {
         "spread_record": "103-109-1",
