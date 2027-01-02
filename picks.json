@@ -1,14 +1,14 @@
 {
-  "last_updated": "Jan 1, 2027 | 7:21 PM ET",
-  "last_updated_iso": "2027-01-01T19:21:41.127530-05:00",
+  "last_updated": "Jan 1, 2027 | 8:21 PM ET",
+  "last_updated_iso": "2027-01-01T20:21:41.075904-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2027-01-01",
     "game_count": 5,
-    "spread_signal_count": 4,
-    "total_signal_count": 5,
-    "next_snapshot": "7:25 PM ET",
-    "next_snapshot_iso": "2027-01-01T19:25:00-05:00"
+    "spread_signal_count": 5,
+    "total_signal_count": 6,
+    "next_snapshot": "8:25 PM ET",
+    "next_snapshot_iso": "2027-01-01T20:25:00-05:00"
   },
   "spreads": [
     {
@@ -46,6 +46,24 @@
       "minutes_before_tip": 78.5,
       "game_time": "5:10 PM ET",
       "snapshot_time": "2027-01-01T20:51:32.846543+00:00"
+    },
+    {
+      "event_id": "1ab2241c43e97bc22420e000a1521e9e",
+      "away_team": "Boston Celtics",
+      "home_team": "Utah Jazz",
+      "pick_team": "Boston Celtics",
+      "line": "-8.5",
+      "book": "FanDuel",
+      "decimal_odds": "1.95",
+      "model_cover_probability": "69.1%",
+      "sportsbook_fair_probability": "49.0%",
+      "model_edge": "20.1%",
+      "modeled_ev": "+34.7%",
+      "ev_numeric": 0.3466310510248582,
+      "model_projection": "Boston Celtics by 14.7",
+      "minutes_before_tip": 78.5,
+      "game_time": "9:40 PM ET",
+      "snapshot_time": "2027-01-02T01:21:32.794120+00:00"
     },
     {
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
@@ -138,6 +156,24 @@
       "minutes_before_tip": 78.4,
       "game_time": "8:40 PM ET",
       "snapshot_time": "2027-01-02T00:21:36.998573+00:00"
+    },
+    {
+      "event_id": "1ab2241c43e97bc22420e000a1521e9e",
+      "away_team": "Boston Celtics",
+      "home_team": "Utah Jazz",
+      "side": "OVER",
+      "line": "223.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.93",
+      "model_probability": "68.8%",
+      "sportsbook_fair_probability": "50.0%",
+      "model_edge": "18.8%",
+      "modeled_ev": "+32.8%",
+      "ev_numeric": 0.3280069359445124,
+      "model_projection": "233.1 points",
+      "minutes_before_tip": 78.4,
+      "game_time": "9:40 PM ET",
+      "snapshot_time": "2027-01-02T01:21:37.045510+00:00"
     },
     {
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
