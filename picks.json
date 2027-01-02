@@ -1,12 +1,12 @@
 {
-  "last_updated": "Jan 1, 2027 | 10:30 PM ET",
-  "last_updated_iso": "2027-01-01T22:30:11.543612-05:00",
+  "last_updated": "Jan 1, 2027 | 11:00 PM ET",
+  "last_updated_iso": "2027-01-01T23:00:11.776111-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2027-01-01",
     "game_count": 5,
     "spread_signal_count": 1,
-    "total_signal_count": 2,
+    "total_signal_count": 1,
     "next_snapshot": "Target times passed",
     "next_snapshot_iso": null
   },
@@ -32,24 +32,6 @@
   ],
   "totals": [
     {
-      "event_id": "73848306120bddb1683f27c1ce84357a",
-      "away_team": "Dallas Mavericks",
-      "home_team": "Houston Rockets",
-      "side": "OVER",
-      "line": "219.5",
-      "book": "LowVig.ag",
-      "decimal_odds": "1.96",
-      "model_probability": "75.6%",
-      "sportsbook_fair_probability": "49.4%",
-      "model_edge": "26.3%",
-      "modeled_ev": "+48.2%",
-      "ev_numeric": 0.4821950224398205,
-      "model_projection": "232.8 points",
-      "minutes_before_tip": 78.4,
-      "game_time": "8:40 PM ET",
-      "snapshot_time": "2027-01-02T00:21:36.998573+00:00"
-    },
-    {
       "event_id": "1ab2241c43e97bc22420e000a1521e9e",
       "away_team": "Boston Celtics",
       "home_team": "Utah Jazz",
@@ -69,6 +51,24 @@
     }
   ],
   "history": [
+    {
+      "market": "Total",
+      "event_id": "73848306120bddb1683f27c1ce84357a",
+      "game_date": "2027-01-01",
+      "commence_time": "2027-01-02 01:40:00+00:00",
+      "game_time": "8:40 PM ET",
+      "away_team": "Dallas Mavericks",
+      "home_team": "Houston Rockets",
+      "selection": "OVER",
+      "line": "219.5",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.96",
+      "result": "LOSS",
+      "pnl": "-1.00",
+      "home_pts": 104,
+      "away_pts": 114,
+      "minutes_before_tip": 78.4
+    },
     {
       "market": "Spread",
       "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
@@ -1850,49 +1850,31 @@
       "home_pts": 104,
       "away_pts": 113,
       "minutes_before_tip": 78.2
-    },
-    {
-      "market": "Spread",
-      "event_id": "91ed2dba95756398ec7febd3bf857aab",
-      "game_date": "2026-12-01",
-      "commence_time": "2026-12-02 03:10:00+00:00",
-      "game_time": "10:10 PM ET",
-      "away_team": "Utah Jazz",
-      "home_team": "Golden State Warriors",
-      "selection": "Golden State Warriors",
-      "line": "-4.5",
-      "book": "BetMGM",
-      "decimal_odds": "2.00",
-      "result": "LOSS",
-      "pnl": "-1.00",
-      "home_pts": 110,
-      "away_pts": 114,
-      "minutes_before_tip": 78.4
     }
   ],
   "performance": {
     "spread_record": "105-111-1",
     "spread_roi": "-5.3%",
-    "totals_record": "106-105-0",
-    "totals_roi": "-2.9%",
+    "totals_record": "106-106-0",
+    "totals_roi": "-3.4%",
     "periods": {
       "7": {
         "spread_record": "5-5-0",
         "spread_roi": "-2.8%",
-        "totals_record": "7-3-0",
-        "totals_roi": "35.8%"
+        "totals_record": "7-4-0",
+        "totals_roi": "23.5%"
       },
       "30": {
         "spread_record": "15-26-0",
         "spread_roi": "-29.1%",
-        "totals_record": "23-16-0",
-        "totals_roi": "14.3%"
+        "totals_record": "23-17-0",
+        "totals_roi": "11.4%"
       },
       "All": {
         "spread_record": "105-111-1",
         "spread_roi": "-5.3%",
-        "totals_record": "106-105-0",
-        "totals_roi": "-2.9%"
+        "totals_record": "106-106-0",
+        "totals_roi": "-3.4%"
       }
     }
   },
@@ -1933,13 +1915,13 @@
     {
       "edge_range": "20%+",
       "spread_record": "25-25-0",
-      "total_record": "25-22-0",
-      "combined_record": "50-47-0",
-      "combined_win_rate": "51.5%",
-      "combined_roi": "+0.2%",
+      "total_record": "25-23-0",
+      "combined_record": "50-48-0",
+      "combined_win_rate": "51.0%",
+      "combined_roi": "-0.8%",
       "spread_n": 50,
-      "total_n": 47,
-      "combined_n": 97
+      "total_n": 48,
+      "combined_n": 98
     }
   ]
 }
