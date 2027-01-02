@@ -1,14 +1,14 @@
 {
-  "last_updated": "Jan 2, 2027 | 11:51 AM ET",
-  "last_updated_iso": "2027-01-02T11:51:41.467120-05:00",
+  "last_updated": "Jan 2, 2027 | 3:51 PM ET",
+  "last_updated_iso": "2027-01-02T15:51:47.791783-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2027-01-02",
-    "game_count": 10,
+    "game_count": 9,
     "spread_signal_count": 1,
-    "total_signal_count": 1,
-    "next_snapshot": "11:55 AM ET",
-    "next_snapshot_iso": "2027-01-02T11:55:00-05:00"
+    "total_signal_count": 2,
+    "next_snapshot": "3:55 PM ET",
+    "next_snapshot_iso": "2027-01-02T15:55:00-05:00"
   },
   "spreads": [
     {
@@ -48,6 +48,24 @@
       "minutes_before_tip": 78.4,
       "game_time": "1:10 PM ET",
       "snapshot_time": "2027-01-02T16:51:36.572473+00:00"
+    },
+    {
+      "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "away_team": "New York Knicks",
+      "home_team": "Denver Nuggets",
+      "side": "OVER",
+      "line": "224.5",
+      "book": "DraftKings",
+      "decimal_odds": "1.87",
+      "model_probability": "58.0%",
+      "sportsbook_fair_probability": "51.0%",
+      "model_edge": "6.9%",
+      "modeled_ev": "+8.4%",
+      "ev_numeric": 0.0837760097919217,
+      "model_projection": "228.6 points",
+      "minutes_before_tip": 78.3,
+      "game_time": "5:10 PM ET",
+      "snapshot_time": "2027-01-02T20:51:40.558499+00:00"
     }
   ],
   "history": [
