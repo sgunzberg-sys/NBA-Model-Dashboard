@@ -1,17 +1,55 @@
 {
-  "last_updated": "Jan 2, 2027 | 9:01 AM ET",
-  "last_updated_iso": "2027-01-02T09:01:29.757159-05:00",
+  "last_updated": "Jan 2, 2027 | 11:51 AM ET",
+  "last_updated_iso": "2027-01-02T11:51:41.467120-05:00",
   "snapshot_rule": "45-120 minutes before tip; target 75 minutes",
   "slate": {
     "slate_date": "2027-01-02",
     "game_count": 10,
-    "spread_signal_count": 0,
-    "total_signal_count": 0,
+    "spread_signal_count": 1,
+    "total_signal_count": 1,
     "next_snapshot": "11:55 AM ET",
     "next_snapshot_iso": "2027-01-02T11:55:00-05:00"
   },
-  "spreads": [],
-  "totals": [],
+  "spreads": [
+    {
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "away_team": "Cleveland Cavaliers",
+      "home_team": "Charlotte Hornets",
+      "pick_team": "Charlotte Hornets",
+      "line": "+1.5",
+      "book": "BetMGM",
+      "decimal_odds": "1.95",
+      "model_cover_probability": "61.3%",
+      "sportsbook_fair_probability": "49.2%",
+      "model_edge": "12.1%",
+      "modeled_ev": "+19.6%",
+      "ev_numeric": 0.1961077191452245,
+      "model_projection": "Charlotte Hornets by 2.5",
+      "minutes_before_tip": 78.5,
+      "game_time": "1:10 PM ET",
+      "snapshot_time": "2027-01-02T16:51:32.408934+00:00"
+    }
+  ],
+  "totals": [
+    {
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "away_team": "Cleveland Cavaliers",
+      "home_team": "Charlotte Hornets",
+      "side": "OVER",
+      "line": "217",
+      "book": "LowVig.ag",
+      "decimal_odds": "1.96",
+      "model_probability": "71.5%",
+      "sportsbook_fair_probability": "49.4%",
+      "model_edge": "22.1%",
+      "modeled_ev": "+40.1%",
+      "ev_numeric": 0.4014279885760914,
+      "model_projection": "228.0 points",
+      "minutes_before_tip": 78.4,
+      "game_time": "1:10 PM ET",
+      "snapshot_time": "2027-01-02T16:51:36.572473+00:00"
+    }
+  ],
   "history": [
     {
       "market": "Spread",
